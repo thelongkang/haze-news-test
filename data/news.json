@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T06:33:20.610539+00:00",
+  "checkedAt": "2026-11-28T15:58:24.026108+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-11-28T06:33:20.610539+00:00",
+      "fetchedAt": "2026-11-28T15:58:24.026108+00:00",
       "available": true,
       "items": [
         {
           "title": "CNA938 Rewind - Did we just go from haze to flash floods? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa0JzZGNQNHRIbmdpVkRLWGs0c1ZqdnFha1JSbnI0YUN1elRpUGZXZFdvTHpXeFFwT002MVRhaktFUVBZc0xTRmo3OXBoZ3dybHMwT0UzNTRTZ254SE1fTUtkcmVTTExkS2dVdGgxQnB1MFlIazUydUpLOERhekc0NDBEM0pjZGZYOXBvZ2dxX2NoSFo4Nk0tal96bmluc18wVlRv?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmpWazFnTGJHM1hwd21Ob2FreDRQOE5aWUs1ZEtyVkVVcWprdTdMdUlQUENTUGwtOWx2RlZ2Zzh6eHYxbDJMMUxTQWM1SFdDWmQ4S2Y4eXUyWkpsVzYzZTNMYnFaeWpOQnptWE9lRDVMS09wU1pBMEl3Q3ZoVUdYZFA3bUhReFN2T09Wd3k1SGt1V1RlLVJkUXNJeVFfNzBMZWY0NE1QUmFDU1JCLVY1R0htM2hIRXNzVTFqYlpwTWFjQnE1SXB4bGN6eUE0QnM?oc=5",
           "published": "2026-11-26T11:05:06+00:00",
           "source": "CNA",
           "via": "Google News"
@@ -25,7 +25,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-11-28T06:33:20.610539+00:00",
+      "fetchedAt": "2026-11-28T15:58:24.026108+00:00",
       "available": true,
       "items": [
         {
