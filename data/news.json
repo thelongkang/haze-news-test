@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T15:58:24.026108+00:00",
+  "checkedAt": "2026-11-29T05:53:29.179451+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-11-28T15:58:24.026108+00:00",
+      "fetchedAt": "2026-11-29T05:53:29.179451+00:00",
       "available": true,
       "items": [
         {
@@ -25,7 +25,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-11-28T15:58:24.026108+00:00",
+      "fetchedAt": "2026-11-29T05:53:29.179451+00:00",
       "available": true,
       "items": [
         {
