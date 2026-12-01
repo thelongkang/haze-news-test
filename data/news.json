@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T19:58:27.118209+00:00",
+  "checkedAt": "2026-12-01T14:36:21.301734+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-11-30T19:58:27.118209+00:00",
+      "fetchedAt": "2026-12-01T14:36:21.301734+00:00",
       "available": true,
       "items": [
         {
@@ -13,21 +13,28 @@
           "published": "2026-11-26T11:05:06+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "indonesia peatland fire haze latest news & coverage",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kMzBwU2lDb1c0MjExbTFNYi1HQUZ3ZDdJUUs5bjRkTjVacFk5Vl9IS0tmOS01SDBpSktkTHptM1RjY2NSSjVIUld6TXBuT0hXQlZBN2FLd2tUNW15STNaYnVqbTlHUFl0b0xLenZVemtRS1Ax?oc=5",
-          "published": "2026-11-25T00:08:51+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-11-30T19:58:27.118209+00:00",
+      "fetchedAt": "2026-12-01T14:36:21.301734+00:00",
       "available": true,
       "items": [
+        {
+          "title": "Why this year’s haze in Singapore could be as bad as 2015",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
+          "published": "2026-11-30T23:31:18+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "Grace Fu: Singapore ready to assist with Indonesia over haze-causing forest fires",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZXpGaE81emI5TGRLa1dFQjhMSUEyYjEyZy02S3lSWTVSakRObE9IOUhtdnp0V0JpUUVPOTByUGZJSDc0ZGdWOXloTVZMRGV0ZHdYel9BQi1uc1Q4eVE?oc=5",
+          "published": "2026-11-30T22:57:03+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
         {
           "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
@@ -39,13 +46,6 @@
           "title": "Employers are encouraged to let employees work from home amid haze situation: Jasmin Lau",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yTHduODRkanhKdTFaSDlGdHp0cU5iT0pOb2ptdGJ1NUxmdXVpWTdEYWdFMXd2Y1otbi03TUFrZzdyTE05ekNzdGlxWm1QU042VjluUnV3NjZaS3RpVGc?oc=5",
           "published": "2026-11-30T09:17:07+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Why this year’s haze in Singapore could be as bad as 2015",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
-          "published": "2026-11-30T04:12:30+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
@@ -71,20 +71,6 @@
           "via": "Google News"
         },
         {
-          "title": "Kalimantan suffocates under eerie orange skies as PM2.5 levels hit 5x hazardous limits",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMFByZnlkclhYS0VpcHFoY2JzY01CNkRRWVp2QUlib3dFZHduNm02dnNRcGhDVFlyblphTVNoRG5EYl9MZ2RJdENUcG1NM3BUNFdvd2doUlpwd0o3MUE?oc=5",
-          "published": "2026-11-30T01:34:50+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
-          "published": "2026-11-30T00:09:24+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
           "title": "Haze vs VIPs at BigBang concert in Singapore",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZVTVmYllZMzhpemx1U1JKbDNxb1FaczFTRUdZMXpRaEJLQl9Ca0UyYUJ6b2ZKV2NIN1l1YXhaNVBpWFpUTzVVSVlNQ0FSYjZJNkI1amFVZ09UcWFzQ2c?oc=5",
           "published": "2026-11-29T13:27:14+00:00",
@@ -95,6 +81,13 @@
           "title": "NEA to investigate companies responsible for transboundary haze in S’pore: Grace Fu",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9heGFKUTdma0ZKQmQtMWpsMjMtWVEta0dSOUlYQ2M4N1NyOHQ0Vnd6NUlLTTlvanJyZUJqc1lBcnV1RmlCNkt5a01IXzFQR3Bta1lKVXc4d1FrTmdVZ0E?oc=5",
           "published": "2026-11-29T12:31:49+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "Proposed changes to haze law includes new ways of establishing liability for haze-causing fires",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WRkRjbjNhWVBoR2R2LTNUOUx0a0ZOYUVNbkRuNU5fTUx5WXNRWXJQLTlyMzdwZTFJQTBNQ0xvVklJdUJCaEVDM1FTeVRRdXZTNVBlbTVXWTVmYTVOTWc?oc=5",
+          "published": "2026-11-29T09:16:37+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
