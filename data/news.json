@@ -1,37 +1,36 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T20:21:55.155910+00:00",
+  "checkedAt": "2026-12-03T23:58:14.906642+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-02T20:21:55.155910+00:00",
+      "fetchedAt": "2026-12-03T23:58:14.906642+00:00",
       "available": true,
-      "items": [
-        {
-          "title": "CNA938 Rewind - Did we just go from haze to flash floods? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmpWazFnTGJHM1hwd21Ob2FreDRQOE5aWUs1ZEtyVkVVcWprdTdMdUlQUENTUGwtOWx2RlZ2Zzh6eHYxbDJMMUxTQWM1SFdDWmQ4S2Y4eXUyWkpsVzYzZTNMYnFaeWpOQnptWE9lRDVMS09wU1pBMEl3Q3ZoVUdYZFA3bUhReFN2T09Wd3k1SGt1V1RlLVJkUXNJeVFfNzBMZWY0NE1QUmFDU1JCLVY1R0htM2hIRXNzVTFqYlpwTWFjQnE1SXB4bGN6eUE0QnM?oc=5",
-          "published": "2026-11-26T11:05:06+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        }
-      ]
+      "items": []
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-02T20:21:55.155910+00:00",
+      "fetchedAt": "2026-12-03T23:58:14.906642+00:00",
       "available": true,
       "items": [
         {
-          "title": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5PMERVX0ZsMjROaWRTTHFoUGhLSmlwY0p0YTR1REdReGs3eEhFNE5HdXliVVJ0VFQ2NVhDbk9zVEt4MS04MFBSYk50TTdjSFhCbEtmY0MtMDRMTEREcGg5VU5oRnpKaXZESEF2T3VycGZUXzdKRW1LSl9FaVlSRHIxcXIxTGJwelNQdXlVREdSVS1PS05VOEpyZHBDU3JzQkdWM1d0ZXRVcGhVcjVjcXFvUldfQmJaZ3dXZw?oc=5",
-          "published": "2026-12-02T14:08:00+00:00",
+          "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
+          "published": "2026-12-03T15:36:25+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
         {
-          "title": "Why this year’s haze in Singapore could be as bad as 2015",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsX2l1MDV6LU5lbWJYbW96WXdkV3o3eUczNldUZ3BFeHJXWmR4dUJtbG9Yc3NWTmUtWVJhSklSQTBKVlZGdGlPYjVoU04zaXNPaGI1UHpTZWRiT2pYQlE?oc=5",
-          "published": "2026-12-02T03:53:39+00:00",
+          "title": "Grace Fu: Singapore ready to assist with Indonesia over haze-causing forest fires",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZXpGaE81emI5TGRLa1dFQjhMSUEyYjEyZy02S3lSWTVSakRObE9IOUhtdnp0V0JpUUVPOTByUGZJSDc0ZGdWOXloTVZMRGV0ZHdYel9BQi1uc1Q4eVE?oc=5",
+          "published": "2026-12-02T18:50:19+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5PMERVX0ZsMjROaWRTTHFoUGhLSmlwY0p0YTR1REdReGs3eEhFNE5HdXliVVJ0VFQ2NVhDbk9zVEt4MS04MFBSYk50TTdjSFhCbEtmY0MtMDRMTEREcGg5VU5oRnpKaXZESEF2T3VycGZUXzdKRW1LSl9FaVlSRHIxcXIxTGJwelNQdXlVREdSVS1PS05VOEpyZHBDU3JzQkdWM1d0ZXRVcGhVcjVjcXFvUldfQmJaZ3dXZw?oc=5",
+          "published": "2026-12-02T14:08:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
@@ -46,13 +45,6 @@
           "title": "S’pore can designate errant entities or individuals under proposed amendments to haze law",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCU2prLUlmeHd5eVA2UVdUSW9hNi1hZHhJNkI1VGkzM1hiblZKZFNzNGZqaDR2REZENVJaN1d0blMtRzZDNXhaTy1BeWJ0RHNZREEzM2d6ZDBqTldmUHc?oc=5",
           "published": "2026-12-02T02:06:33+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
-          "published": "2026-12-01T23:33:20+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
