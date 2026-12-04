@@ -1,18 +1,39 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T23:58:14.906642+00:00",
+  "checkedAt": "2026-12-04T13:22:01.774742+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-03T23:58:14.906642+00:00",
+      "fetchedAt": "2026-12-04T13:22:01.774742+00:00",
       "available": true,
       "items": []
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-03T23:58:14.906642+00:00",
+      "fetchedAt": "2026-12-04T13:22:01.774742+00:00",
       "available": true,
       "items": [
+        {
+          "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
+          "published": "2026-12-04T03:11:32+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "Haze situation in Singapore worsens as east and west regions reach unhealthy PSI levels",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WHZEZWtPSU5lWV9LcjRWekhmcVN6Zmd3WXZBRnllT2tSdkpiOV9ZaTF1RnBvUGJXWV8tQnVZRmF6bjFEVDdFS2Z6UEkxcXNNMFA1MVkyRG9Qa2dsdnc?oc=5",
+          "published": "2026-12-04T01:18:09+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "The Purple Parade set to return in March 2027 after haze rained on 2026 edition",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcnJBNVVKOFNyb2p1dHBJYnAyVGRDaV9oU0hYM0l2aFFnR0FtdEZpVFppWWtoMUZld21VVC1BaThlTnlVXzFnYzhjdktEeHRsUW9PVnNCcnlRWW02RHphRFQ0akQ0NW9kaTNJRFdDMmtiUE1QUGk2RzY3Qk1uQlJvSmV1cjY0X3B3UVAxelViUTAwQzhPTWR0ZWU4UmlHcTR1SG1EbENDc282NmJLQUYzdTdkWl9DTmxRa1E?oc=5",
+          "published": "2026-12-04T00:08:00+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
         {
           "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
@@ -56,30 +77,9 @@
           "via": "Google News"
         },
         {
-          "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
-          "published": "2026-12-01T21:46:23+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
           "title": "Kalimantan suffocates under eerie orange skies as PM2.5 levels hit 5x hazardous limits",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMFByZnlkclhYS0VpcHFoY2JzY01CNkRRWVp2QUlib3dFZHduNm02dnNRcGhDVFlyblphTVNoRG5EYl9MZ2RJdENUcG1NM3BUNFdvd2doUlpwd0o3MUE?oc=5",
           "published": "2026-12-01T19:59:16+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "The Singapore connections to the Indonesian companies causing the haze",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12LTZsQnVNSE9BeElxVzd1STh4U3VXMm1xbjRUaGtBUXkyTE56WDZZS0N4Mnd6SGZXZG5vamRrREYzOGpTYjRmelMyNnlBRkozMnVkb0xzS2x1bU82RXc?oc=5",
-          "published": "2026-12-01T16:33:38+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Haze vs VIPs at BigBang concert in Singapore",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZVTVmYllZMzhpemx1U1JKbDNxb1FaczFTRUdZMXpRaEJLQl9Ca0UyYUJ6b2ZKV2NIN1l1YXhaNVBpWFpUTzVVSVlNQ0FSYjZJNkI1amFVZ09UcWFzQ2c?oc=5",
-          "published": "2026-12-01T14:40:08+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
