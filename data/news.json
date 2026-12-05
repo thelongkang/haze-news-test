@@ -1,32 +1,18 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T13:22:01.774742+00:00",
+  "checkedAt": "2026-12-05T06:19:32.899298+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-04T13:22:01.774742+00:00",
+      "fetchedAt": "2026-12-05T06:19:32.899298+00:00",
       "available": true,
       "items": []
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-04T13:22:01.774742+00:00",
+      "fetchedAt": "2026-12-05T06:19:32.899298+00:00",
       "available": true,
       "items": [
-        {
-          "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
-          "published": "2026-12-04T03:11:32+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Haze situation in Singapore worsens as east and west regions reach unhealthy PSI levels",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WHZEZWtPSU5lWV9LcjRWekhmcVN6Zmd3WXZBRnllT2tSdkpiOV9ZaTF1RnBvUGJXWV8tQnVZRmF6bjFEVDdFS2Z6UEkxcXNNMFA1MVkyRG9Qa2dsdnc?oc=5",
-          "published": "2026-12-04T01:18:09+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
         {
           "title": "The Purple Parade set to return in March 2027 after haze rained on 2026 edition",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcnJBNVVKOFNyb2p1dHBJYnAyVGRDaV9oU0hYM0l2aFFnR0FtdEZpVFppWWtoMUZld21VVC1BaThlTnlVXzFnYzhjdktEeHRsUW9PVnNCcnlRWW02RHphRFQ0akQ0NW9kaTNJRFdDMmtiUE1QUGk2RzY3Qk1uQlJvSmV1cjY0X3B3UVAxelViUTAwQzhPTWR0ZWU4UmlHcTR1SG1EbENDc282NmJLQUYzdTdkWl9DTmxRa1E?oc=5",
@@ -35,51 +21,9 @@
           "via": "Google News"
         },
         {
-          "title": "Singapore to strengthen regional framework on haze when it’s ASEAN chair in 2027",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWVBXSVY3emdXYmlWWG82UDVpdEpEMi1TWGJtdlE4aWZDeDFLM1h3anJ0NGd4NXpsWXE2TEdrc3NEVl8tSW1ObHdfX093d3BxTGZRbE1LOWRQX3BvNWc?oc=5",
-          "published": "2026-12-03T15:36:25+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Grace Fu: Singapore ready to assist with Indonesia over haze-causing forest fires",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZXpGaE81emI5TGRLa1dFQjhMSUEyYjEyZy02S3lSWTVSakRObE9IOUhtdnp0V0JpUUVPOTByUGZJSDc0ZGdWOXloTVZMRGV0ZHdYel9BQi1uc1Q4eVE?oc=5",
-          "published": "2026-12-02T18:50:19+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
           "title": "What the 2026 haze teaches us about sustainable cities and how youths can respond",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5PMERVX0ZsMjROaWRTTHFoUGhLSmlwY0p0YTR1REdReGs3eEhFNE5HdXliVVJ0VFQ2NVhDbk9zVEt4MS04MFBSYk50TTdjSFhCbEtmY0MtMDRMTEREcGg5VU5oRnpKaXZESEF2T3VycGZUXzdKRW1LSl9FaVlSRHIxcXIxTGJwelNQdXlVREdSVS1PS05VOEpyZHBDU3JzQkdWM1d0ZXRVcGhVcjVjcXFvUldfQmJaZ3dXZw?oc=5",
           "published": "2026-12-02T14:08:00+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Subsidy schemes to be implemented as haze persists in Singapore: Ong Ye Kung",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UUmFteVY3ZVB4N3dlYm9RYzFZTGlrZUdBeEZEMnFldkJRWnc0eXo3Z1kya0tMSDFsZ1VDT1dQUzBZOVZISXV5RVpSYlk2cUg0SU1RRjNJXzhGU1JvSVE?oc=5",
-          "published": "2026-12-02T02:31:57+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "S’pore can designate errant entities or individuals under proposed amendments to haze law",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCU2prLUlmeHd5eVA2UVdUSW9hNi1hZHhJNkI1VGkzM1hiblZKZFNzNGZqaDR2REZENVJaN1d0blMtRzZDNXhaTy1BeWJ0RHNZREEzM2d6ZDBqTldmUHc?oc=5",
-          "published": "2026-12-02T02:06:33+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "12 days over 101 PSI: Singapore’s longest stretch of unhealthy air quality since 2015 haze",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1V0w5RG5xbjMxMEYzam5sR1FaZ3cwaGNQamNqQTlBTnR1U1puSHR5blpKVUQzSFE2SWR5bkwyWFh3ZW9YZ3FuT2pIUGFET0ZGNWdQTHk0RDVpdlNnWFE?oc=5",
-          "published": "2026-12-01T22:08:43+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Kalimantan suffocates under eerie orange skies as PM2.5 levels hit 5x hazardous limits",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMFByZnlkclhYS0VpcHFoY2JzY01CNkRRWVp2QUlib3dFZHduNm02dnNRcGhDVFlyblphTVNoRG5EYl9MZ2RJdENUcG1NM3BUNFdvd2doUlpwd0o3MUE?oc=5",
-          "published": "2026-12-01T19:59:16+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
