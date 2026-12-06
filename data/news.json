@@ -1,16 +1,87 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T16:07:37.105072+00:00",
+  "checkedAt": "2026-12-06T06:03:35.890512+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-05T16:07:37.105072+00:00",
+      "fetchedAt": "2026-12-06T06:03:35.890512+00:00",
       "available": true,
-      "items": []
+      "items": [
+        {
+          "title": "CNA938 Rewind - Feeling the haze yet? Cases rise and so do health concerns",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3J3bldUaWdTSVVlVmFrYzlYOS04dTNBSzRsaDlXcnhlSFFhZzJRcnhHSDNvcGtBdVNncV9FM0k5T2tSeWNfMHZGYkhnWjhnbGl0TnhKMWgtODVoODJlSmdxaVlqLVp5Mlp6YlowRDMyVGp4R0s5M3Z2cjJYTGlVcjNUckRjWGpPNTViSkYzWDEydFo0NU5zZEc3aFFIdzJkSG1aNXlCSm5SV3EtZHdEakhSdC1HZW95S1A1OXllT3pnT3gwUGxseGlLbHJoeE9DX2dSQ0JydlFfUkdWZmR5aVp3?oc=5",
+          "published": "2026-12-06T02:53:00+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is it haze? This nightly burning smell is more likely linked to peatland fires from the North #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdHIzTGNQZEtvT2hSTUtzZktCTDJiNXZiYlhZbi1FQ0Rsa19pUHB3clF3NWFxNUFISGt2SDRqSkJuYl9VZzBLUlRNaFA4aXN3eUlWZGoxQ3lNbVVidUwycE1xZHJyUzFvM19nRlVramh4bnl1WlNFRmdLcnhzNXBSQzE4SnRGUUZfNk5NanNUbFRjRXhidWlMU3oxbkJsdDNNenA1UE5CSGFiZmN3clJsVzA0Yk5teWdZTW14LVpyRmFiV1lSRG52OE80dUJ5MlQtOXhiNE1hVUpxRmdRSmUyVzN3TTI5aUR5TkxINWJ6WVZRQ0Z3OUFjV0p6Ry1hRW5oX0E?oc=5",
+          "published": "2026-12-06T02:22:12+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ0JHdU5iSW85RmxIN3ZyWmR2TVlYNTN3TTgyTmo2endMN0wtNFFoMXF3XzlHajJQQWZfdWFUbWFTWFBReEk4T0h2ZVdDRjRZR3hKZHloRGFiUFFxWUhCTWFKaDZ6RHBhbzUwbldDY3lQTlBjNi1lMnBqMUVfMU5ZZV9feDVtVzNHWVpYRWg5WGRTeFAydGhNd2hVaGxRMnA2T1FxdG90NDhVQnZURjI0eFlTMGtvV1RsSklEbHoySzRzQllveXpQWjhHSWlvdzd1dGwtQVotRlJ5b3hGQ0k5ak9WX0h0bW9USUJVUjJEOFNnbUYyNHZwdW9Pd1ptZUlP?oc=5",
+          "published": "2026-12-06T01:39:13+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Heat, haze and El Niño: What Singapore needs to know",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUlraUE1ZVNLNW9wa1hCeGRkQnp1ZVFSajI3NVV5NGUxS2oxc0tyVXlpSUpEYjltMmtrNUREdTdyX1BHZ0hpUzR0R19PNHhQWDdJOHJWQ3FoYlljZjNrdHg4RHRFdVVLUWdXby1zWmRNZUdOV1pJcHVlY1dCMkhUMWNkZ054b0IzRHNjMzFObXZoMUhLbmJaMkxfSVRZUVB5SmtnZG9aa2JYZkJ4WEpkRlp6NkxVV2pMTE1pT0s4SXlZZU5mRjI3YWFEUDJOaWsyZ2NTVE11OVFjdw?oc=5",
+          "published": "2026-12-06T00:58:18+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRVNYaEh0NnFMdkhSMGJtWGxsMjhoWVJuRlBxM2U1ZU1YTldjVjgtRFZteGxUNEF6S2lUdXBUcU5nOXl3S2pHTWdUbUtibHN4dkZ2NnNhUXdJeUx6N1d4bDliSUVZQXpBOWxlQnA2d3pHQ0pPQ0Q2QnVMZ0ZYTzFtM0gycEczZkY1aFg3bEdDajFDSUJ4eVEycWYwcGtaU1JyTDFkVzg2bEV0UU1SajllQk9sYjlQVktZRlB2NkxZQkgzZV8zenVXMEg2MG1WdWU0QVMybW9tbnNCcVRTcGFPSnkwUHlJRlFrNW1KN1FrMl9lcmFaTzVRbE5UYi0tYVVJYjJJ?oc=5",
+          "published": "2026-12-05T23:45:42+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #HazeHealth: PM2.5 settling on our food, could be as damaging to your health as micro-plastics #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNemM2bUVLZEk1ODJHVko1Ym9mVHdSenRjU21TZzVENGhpOXc1NFN0M0wyY0tEM2U2WmpGdnlUWE8tYUNScmF0MHJuMFAtdEwyUU5ST3JEaHFEWWVFRTZoMzloeXBZOGNKc1lzaVdsSW9paUVlU1VqUlA3ckVFbExQeXh4cjVWZVpPQXoxTjhpZUJfa3NLLXhnWDEtTXV2TTlVOWx0Z3JjSGpWdWRCRnBYajl4Q1A3QzdaRnJsdVFZNlJCYWVZV3pkQmNjLTREREZ3ZGpjSC1IMUdfZThuUDhsQkRGWkRuLUlveFQwTUlrUVM4SEJEWlBHWWlnckdseE5EQXg4U3AwY3pURVczcWc?oc=5",
+          "published": "2026-12-05T21:37:21+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #TalkBack: It's hazy, would you rather be working from home during this period?",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX2lFeEJTeXM0WW1qb3Rray03Z3pUd3o2RUJRMEhsQTZJdjNCUVlOOXZnZ2hnd2hzTWx5dURicERpMS1XTnd0Q3o5Sll3aUxOUFlRY244dzBTaDdRYUFYRGhRbnM1OG9INVBEYjVSSmZLNkhVNHpndkhuZ3RlaUlnZ1pjbE1NYVZWdDlRaGhxMEFMTkE3ZzNCX05ZRXUtb0liZUZCeEs0YmtlQ3h1eEdDUkpqZFQtUjAzNEJZOS12Q2JZcTByTG1FXzFqeC1hbzIxLXdXREZaR09NWExFU1dZS2lYMHJvcFRXeWJWNEF0Yw?oc=5",
+          "published": "2026-12-05T20:40:16+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTENnYV9Fb2RtQW1wSnd0blBnSXBidEtDRTVvQ19CeG5iTC1ZclhlZWVMX01Gcl9QMmVRSTQ4Z1V0Z3FOSUk4c3pYNkVJTGZodzhhamE1ZDhQM0FZMzllbzhTVTlJaFhTUFB2c09lbXpzbnJ3SDBXakMzaEI0eWJTUjhoYjhpSVlaMmczLTRzdkg4NURfbnl6WXdwMS16VXJhZGxHVTNnaHVVUzdJdHRUTW00dlNfcWNDQmQxdXln?oc=5",
+          "published": "2026-12-05T18:57:12+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is haze costing Singaporeans more than they think?",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbml4bnpXU0FQdDg5cHlyRGJpZWlmN0JveXlJTExQYWE3WWlvaC1KbUVRZ2VVeENPeE1ueFh1M3kxYUpCTThpQWw3TzkwSDhQOXM0azN1YWdfM3hkX3pzQldCdUF6NDJqbGIzc2VRVWhGMVJhZUxlSTl3U3lFY3ZId0ZUMG4za0FWVnAzTFI0Zk5YakVhUHVhcXN3X05jTXRtOWRFekYzSEVsV2d3Um52TDRZSkEyaXQ0bG52SnVyNm9wMTF6dWU5RHJnaWgxVjJR?oc=5",
+          "published": "2026-12-05T18:30:19+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPazgxVFZ5VVc3d3VYcDhvRTE0UHRHMlV3RGJicnAwckdPNWNENUhFaFYzUlB3VVlNVktLSWJMdjU0TThiaGdTNXl4SnREajU1SHU1VTlHSGpiTHFTRnFzN3VPWGFyMGY0aFBzUllBcUJfYy1KU3VScVdoT2diak1YNkdVYXNFd1AyODVQZW94ZXFmZGpOSERaVjU0MXdhaXNzcmxydk1jM1BRZ3R3THhPMkZ4Qk5SRjU3dVdaSUs3X21BOU1tRy1na2FtWi1Od1FJTTB1WmVicXE5Y0UwTUdtelhUem94X2F3YlF6YnNWaTVzYWh3WWJFRi1qWjNtdw?oc=5",
+          "published": "2026-12-05T18:22:46+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        }
+      ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-05T16:07:37.105072+00:00",
+      "fetchedAt": "2026-12-06T06:03:35.890512+00:00",
       "available": true,
       "items": [
         {
