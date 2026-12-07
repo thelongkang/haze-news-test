@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T16:09:45.078586+00:00",
+  "checkedAt": "2026-12-07T06:32:32.547037+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-06T16:09:45.078586+00:00",
+      "fetchedAt": "2026-12-07T06:32:32.547037+00:00",
       "available": true,
       "items": [
         {
@@ -71,9 +71,9 @@
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - Is haze costing Singaporeans more than they think?",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbml4bnpXU0FQdDg5cHlyRGJpZWlmN0JveXlJTExQYWE3WWlvaC1KbUVRZ2VVeENPeE1ueFh1M3kxYUpCTThpQWw3TzkwSDhQOXM0azN1YWdfM3hkX3pzQldCdUF6NDJqbGIzc2VRVWhGMVJhZUxlSTl3U3lFY3ZId0ZUMG4za0FWVnAzTFI0Zk5YakVhUHVhcXN3X05jTXRtOWRFekYzSEVsV2d3Um52TDRZSkEyaXQ0bG52SnVyNm9wMTF6dWU5RHJnaWgxVjJR?oc=5",
-          "published": "2026-12-05T18:30:19+00:00",
+          "title": "CNA938 Rewind - Singapore haze and mental health: How to cope with prolonged poor air quality",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZEtpNmJibmdvWENHTEZnWFZVYmNtWnFCWWQwblNKMTBWNVFrZTZ6WV9YaF9PNDV0bnNsSHRsWi0tYlFxcmpxbXlWcnJ4eWVkRklyV3BGR0d5R2hINEtHUUxtcVpUd2pYZ0Jad0hiLWttbkk1YWRuc21PeHFqMGtTZlgyam5QcUgwZ191WVZhZ2Y1WGwzek5NZ0hqLXhOM1dsMWVwaGJDRTIzTHc2M0NXcTFZT1luWmw3dVBwS2Q1Vk5JLUM3VDdWWDI0b19LODlxeGc?oc=5",
+          "published": "2026-12-05T19:13:18+00:00",
           "source": "CNA",
           "via": "Google News"
         }
@@ -81,7 +81,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-06T16:09:45.078586+00:00",
+      "fetchedAt": "2026-12-07T06:32:32.547037+00:00",
       "available": true,
       "items": [
         {
