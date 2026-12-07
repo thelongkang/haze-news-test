@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T06:32:32.547037+00:00",
+  "checkedAt": "2026-12-07T20:31:58.068770+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-07T06:32:32.547037+00:00",
+      "fetchedAt": "2026-12-07T20:31:58.068770+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - #TalkBack: #HazeHealth: How would you react when visibility on roads worsens, example due to haze?",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOOUdSQmJvdmhYWTUwaHAxRVhhNXkxaXh5cjk2ZGhMZnZiM1VXRTZSQmRmV3hfb2xrc291cWtmRG15eHFuNWpnRlJ2UGhhTWpyV1J3VU1sdTEzdWo2U2VWZXkyRFNqcnEtLXFzOUtwQ1A3cXpBSHBrQWp2UzdpVTF5Y3hMZ050aG83NGhuMDJ4Rjl1VjZKeXg3a0lIOXJwS0MzNXJQLXJsdk9DbEkzOEh3bVlhRDRBU0NfR2JXQ1JVX2tvazJ4cGh4VmdrM0RxdTE1MDlZMUdFWndXMHFmRGlMV0tMZnl4SlpscE9LZVJ6cUZzeWVtTk16UU51ekg3M3pfN3A0WHJDRHFLajVUcHc?oc=5",
+          "published": "2026-12-07T10:23:30+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnhVQmtvN3kxRGF5Q3pwd1BCcndEamk5WUhISXFaNkhOM3JlMmZ4cmc4ZzdrbWZxNjl5WE1YSGFVWjRoaU9HUEtnbnhPQ0ZhOGpRWEZwSk5LVmN4X2huaDh1ckt0cEVrZFlPX3BsZExDd3NYR2tIS0N2dE40WlllV2w0Yk5KeUkwNWdrcmdxTVg1YkZzQmhaWG14OHY4Q0ZqUGxPS0h0VmhnM3RlZGRmWTR4N3pBVUdfd3QwZWxRYm11Q1dlY0Y4Sm5oMlY4QktKTEIzZVFJS0xEQ19SREQ1S2lkT3VCMVBTNkc1QkJDMVpJWEFPSXlqRW5fY0I4Wmc?oc=5",
+          "published": "2026-12-07T07:47:25+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - Did we just go from haze to flash floods? #SGToday",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV3MzR2J0UUNKSlA3TFV0X1N5Sk5hdE15MmVpdnhJYVVVejVIMnVMaTRNZ2JqR2tXMFdodFJxNjQwZWRITW1hV1Y2d3RCZEdBWldTZVRDMkhHX3MxM0NnZEFaRjNvNm5ENnVvTlVzSWprZGNVQnhScDE4Uk5XTmhtcUlxNWR2LWg4QWlDUnZLNTdXU1ZQanhzbjVoU0NieDAwc2R0V29NbThSQTZx?oc=5",
@@ -62,26 +76,12 @@
           "published": "2026-12-05T21:32:07+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: It's hazy, would you rather be working from home during this period?",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX2lFeEJTeXM0WW1qb3Rray03Z3pUd3o2RUJRMEhsQTZJdjNCUVlOOXZnZ2hnd2hzTWx5dURicERpMS1XTnd0Q3o5Sll3aUxOUFlRY244dzBTaDdRYUFYRGhRbnM1OG9INVBEYjVSSmZLNkhVNHpndkhuZ3RlaUlnZ1pjbE1NYVZWdDlRaGhxMEFMTkE3ZzNCX05ZRXUtb0liZUZCeEs0YmtlQ3h1eEdDUkpqZFQtUjAzNEJZOS12Q2JZcTByTG1FXzFqeC1hbzIxLXdXREZaR09NWExFU1dZS2lYMHJvcFRXeWJWNEF0Yw?oc=5",
-          "published": "2026-12-05T20:40:16+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore haze and mental health: How to cope with prolonged poor air quality",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZEtpNmJibmdvWENHTEZnWFZVYmNtWnFCWWQwblNKMTBWNVFrZTZ6WV9YaF9PNDV0bnNsSHRsWi0tYlFxcmpxbXlWcnJ4eWVkRklyV3BGR0d5R2hINEtHUUxtcVpUd2pYZ0Jad0hiLWttbkk1YWRuc21PeHFqMGtTZlgyam5QcUgwZ191WVZhZ2Y1WGwzek5NZ0hqLXhOM1dsMWVwaGJDRTIzTHc2M0NXcTFZT1luWmw3dVBwS2Q1Vk5JLUM3VDdWWDI0b19LODlxeGc?oc=5",
-          "published": "2026-12-05T19:13:18+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-07T06:32:32.547037+00:00",
+      "fetchedAt": "2026-12-07T20:31:58.068770+00:00",
       "available": true,
       "items": [
         {
