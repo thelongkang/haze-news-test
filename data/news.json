@@ -1,16 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T15:04:59.251010+00:00",
+  "checkedAt": "2026-12-11T13:53:37.780443+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-10T15:04:59.251010+00:00",
+      "fetchedAt": "2026-12-11T13:53:37.780443+00:00",
       "available": true,
       "items": [
         {
+          "title": "Deep Dive Podcast - Making companies behind the haze pay: Can Singapore succeed?",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXVHRGlGZE5IbDdyUmtuS0x6cHJzQVNWbklzdHFoakJ5UF9TS3pPTkVYcEhGbEJuNU1ielc1MU1qaUhZa3dQQ1ZNX214aHMtZTdPdDc5UXlwMm1LUUpKT3ZtTm8yQWlzMEQtYmNwSjJ2TzVfMVhjS0VNaVF1c25EeXV0V0p2ME5IakRIVGVkSmxuUUp0OXhfT3FUbWlhMkVPS285VXU5VGkzXzc1T0ttS21XbkZQVkhqdzQxWXRsSjczSDNVXzZWQXF0M0dldklZbFlTQ3FieEhvS05yT0tza1FZWW1kQWs?oc=5",
+          "published": "2026-12-11T08:52:45+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
           "title": "Palm oil producers Bumitama Agri, Golden Agri say NEA is probing them over possible haze-related offences",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkdJWnNBY2NtNm5Mb29odDA1YklDdTEtU3NSNWtWWml2NEFHQl9fWlhqQURWZ04tZXhJTzB2NWtYemo0T2JvVHluTUwxcnB1WjhYYnptalV4SF9lZjFzWHVwVzBrOTU1anlVcUdKTDNUdEhEYllRNU85cWFzQVJBczJiLXU0TVJtV0tYUWl1N2JMWW1VbHo0?oc=5",
-          "published": "2026-12-10T14:10:21+00:00",
+          "published": "2026-12-10T14:10:00+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -69,21 +76,21 @@
           "published": "2026-12-05T21:37:21+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObDVQeGlWbFRrZlh5bkVDUF83ZE05eXo5TThVeFFVTzBrM0pRMWNLU0FObEg1MkJqRnZSb202V1NmekgxWVVnS2ZfSHdxTmpMMkQ0X3hqU01La3NvS21BR0w3UE1fcUgyb1YyNGZCNDNzd2ExTjhuNkpXNUVhTy00ZTlORUctTU1lck1qZnNvZnFxcU5NSnB4SXAyUzM1ZG5zd1o2RVFuU2hJc0V1Z0ZWRk9fR19ydGNhaF84VjYtbHVMQ2ZNX25nNGlINXdXMWJaOVRBSHF6TmFtZWlDbnIwcg?oc=5",
-          "published": "2026-12-05T21:32:07+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-10T15:04:59.251010+00:00",
+      "fetchedAt": "2026-12-11T13:53:37.780443+00:00",
       "available": true,
       "items": [
+        {
+          "title": "NEA issues fresh notices to 10 Singapore-based companies under haze law",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1ZWLTBBNHRQN2s3QnVfQW5xZVF6Uk9jVVFpdEQzclhjNGxlLWJjYzJSWUtlelRyNWtMSmJEbEQwSDFncWRlTjVKNUcyRndOTTRVRHNyc2REVWxaaHNURVZnRm50X1BjS0V1X3ZTbDZrTEh3cmt4dzhjQTA2UTJjUTJidzRScHF2LUJEU0ZPQkFzQ3h3MTBoVzFDMnBRdkNyQ2IzNFFGbDBLUFB2MnZONU1PXzhjTEVUVlRrdFI2WQ?oc=5",
+          "published": "2026-12-11T13:25:00+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
         {
           "title": "NEA investigating Bumitama Agri for possible haze-related offences",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2JyRV9weDYzX1F4OTNkeVUwZ2RoZ0pqNnJYcWxDVVEzdnV5LUs2QkNuZVZVV2lJSGh1QWc3dGJRbFc5b0V1ZkxyX09TUFRRaGJzS1RHZmRETVpYRG9qTHdUUzFpNlhMUk0wM2l0SVYxb1REVTlnRGtfelRZcjdwandYWEY1WjNaWFVDT214UGRXalZVTW5tOTFkY3B1MFplUWp5VnZ3dWs?oc=5",
@@ -95,48 +102,6 @@
           "title": "‘Haze’ tops Singaporeans’ 2026 Google searches",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTRHa2lnODMzalFLRFpDVjd2V3ByR1RvVjFXcjlNMnNfMnJhZzU2OHlubEFMRDhxUXEwVXQ3UjMzdm02UFpkaE9pNmdOMFRGQng1WlJXNi1YbUV0QlczVm5ULUUwWmhvRUxiMEtMcG9HRGhaN3I5V3lFNVFWNWNFU1h2NFdYbElzZUlwVkFMVQ?oc=5",
           "published": "2026-12-10T06:00:00+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "‘Haze’ tops Singaporeans’ 2026 web searches: Google",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0trSzNxT01xclo0UThNWGNpS2xwLUtCdENYWFdja2x5QzRlZmV4SWVnQnpRQmZYOTEtY2JqMzRSZ3NiaU45T1BaUzBPZ2w1d3R3RGNhWDJxN3hSN1NlU3NXdEVld0d3Xy02WmF0T01jU0dzUS1sU1dEb2ROcEhyeWluYlpJcV9yOTNyb1BCYmhobUtrUy1mNHZhaVJiUC1MckZETVF3YjVCMVk?oc=5",
-          "published": "2026-12-10T06:00:00+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Haze situation in Singapore worsens as east and west regions reach unhealthy PSI levels",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WHZEZWtPSU5lWV9LcjRWekhmcVN6Zmd3WXZBRnllT2tSdkpiOV9ZaTF1RnBvUGJXWV8tQnVZRmF6bjFEVDdFS2Z6UEkxcXNNMFA1MVkyRG9Qa2dsdnc?oc=5",
-          "published": "2026-12-10T01:47:06+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Kalimantan suffocates under eerie orange skies as PM2.5 levels hit 5x hazardous limits",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KMFByZnlkclhYS0VpcHFoY2JzY01CNkRRWVp2QUlib3dFZHduNm02dnNRcGhDVFlyblphTVNoRG5EYl9MZ2RJdENUcG1NM3BUNFdvd2doUlpwd0o3MUE?oc=5",
-          "published": "2026-12-09T17:20:53+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Grace Fu: Singapore ready to assist with Indonesia over haze-causing forest fires",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZXpGaE81emI5TGRLa1dFQjhMSUEyYjEyZy02S3lSWTVSakRObE9IOUhtdnp0V0JpUUVPOTByUGZJSDc0ZGdWOXloTVZMRGV0ZHdYel9BQi1uc1Q4eVE?oc=5",
-          "published": "2026-12-07T17:47:35+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
-          "published": "2026-12-05T02:03:14+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "The Purple Parade set to return in March 2027 after haze rained on 2026 edition",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcnJBNVVKOFNyb2p1dHBJYnAyVGRDaV9oU0hYM0l2aFFnR0FtdEZpVFppWWtoMUZld21VVC1BaThlTnlVXzFnYzhjdktEeHRsUW9PVnNCcnlRWW02RHphRFQ0akQ0NW9kaTNJRFdDMmtiUE1QUGk2RzY3Qk1uQlJvSmV1cjY0X3B3UVAxelViUTAwQzhPTWR0ZWU4UmlHcTR1SG1EbENDc282NmJLQUYzdTdkWl9DTmxRa1E?oc=5",
-          "published": "2026-12-04T00:08:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
