@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-11T13:53:37.780443+00:00",
+  "checkedAt": "2026-12-12T13:51:39.200219+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-11T13:53:37.780443+00:00",
+      "fetchedAt": "2026-12-12T13:51:39.200219+00:00",
       "available": true,
       "items": [
         {
@@ -32,13 +32,6 @@
           "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnhVQmtvN3kxRGF5Q3pwd1BCcndEamk5WUhISXFaNkhOM3JlMmZ4cmc4ZzdrbWZxNjl5WE1YSGFVWjRoaU9HUEtnbnhPQ0ZhOGpRWEZwSk5LVmN4X2huaDh1ckt0cEVrZFlPX3BsZExDd3NYR2tIS0N2dE40WlllV2w0Yk5KeUkwNWdrcmdxTVg1YkZzQmhaWG14OHY4Q0ZqUGxPS0h0VmhnM3RlZGRmWTR4N3pBVUdfd3QwZWxRYm11Q1dlY0Y4Sm5oMlY4QktKTEIzZVFJS0xEQ19SREQ1S2lkT3VCMVBTNkc1QkJDMVpJWEFPSXlqRW5fY0I4Wmc?oc=5",
           "published": "2026-12-07T07:47:25+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Feeling the haze yet? Cases rise and so do health concerns",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3J3bldUaWdTSVVlVmFrYzlYOS04dTNBSzRsaDlXcnhlSFFhZzJRcnhHSDNvcGtBdVNncV9FM0k5T2tSeWNfMHZGYkhnWjhnbGl0TnhKMWgtODVoODJlSmdxaVlqLVp5Mlp6YlowRDMyVGp4R0s5M3Z2cjJYTGlVcjNUckRjWGpPNTViSkYzWDEydFo0NU5zZEc3aFFIdzJkSG1aNXlCSm5SV3EtZHdEakhSdC1HZW95S1A1OXllT3pnT3gwUGxseGlLbHJoeE9DX2dSQ0JydlFfUkdWZmR5aVp3?oc=5",
-          "published": "2026-12-06T02:53:00+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -76,12 +69,19 @@
           "published": "2026-12-05T21:37:21+00:00",
           "source": "CNA",
           "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #TalkBack: It's hazy, would you rather be working from home during this period?",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX2lFeEJTeXM0WW1qb3Rray03Z3pUd3o2RUJRMEhsQTZJdjNCUVlOOXZnZ2hnd2hzTWx5dURicERpMS1XTnd0Q3o5Sll3aUxOUFlRY244dzBTaDdRYUFYRGhRbnM1OG9INVBEYjVSSmZLNkhVNHpndkhuZ3RlaUlnZ1pjbE1NYVZWdDlRaGhxMEFMTkE3ZzNCX05ZRXUtb0liZUZCeEs0YmtlQ3h1eEdDUkpqZFQtUjAzNEJZOS12Q2JZcTByTG1FXzFqeC1hbzIxLXdXREZaR09NWExFU1dZS2lYMHJvcFRXeWJWNEF0Yw?oc=5",
+          "published": "2026-12-05T20:40:16+00:00",
+          "source": "CNA",
+          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-11T13:53:37.780443+00:00",
+      "fetchedAt": "2026-12-12T13:51:39.200219+00:00",
       "available": true,
       "items": [
         {
@@ -101,6 +101,13 @@
         {
           "title": "‘Haze’ tops Singaporeans’ 2026 Google searches",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTRHa2lnODMzalFLRFpDVjd2V3ByR1RvVjFXcjlNMnNfMnJhZzU2OHlubEFMRDhxUXEwVXQ3UjMzdm02UFpkaE9pNmdOMFRGQng1WlJXNi1YbUV0QlczVm5ULUUwWmhvRUxiMEtMcG9HRGhaN3I5V3lFNVFWNWNFU1h2NFdYbElzZUlwVkFMVQ?oc=5",
+          "published": "2026-12-10T06:00:00+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "‘Haze’ tops Singaporeans’ 2026 web searches: Google",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0trSzNxT01xclo0UThNWGNpS2xwLUtCdENYWFdja2x5QzRlZmV4SWVnQnpRQmZYOTEtY2JqMzRSZ3NiaU45T1BaUzBPZ2w1d3R3RGNhWDJxN3hSN1NlU3NXdEVld0d3Xy02WmF0T01jU0dzUS1sU1dEb2ROcEhyeWluYlpJcV9yOTNyb1BCYmhobUtrUy1mNHZhaVJiUC1MckZETVF3YjVCMVk?oc=5",
           "published": "2026-12-10T06:00:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
