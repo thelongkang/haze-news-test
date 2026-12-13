@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T13:51:39.200219+00:00",
+  "checkedAt": "2026-12-13T11:55:18.299199+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-12T13:51:39.200219+00:00",
+      "fetchedAt": "2026-12-13T11:55:18.299199+00:00",
       "available": true,
       "items": [
         {
@@ -34,56 +34,21 @@
           "published": "2026-12-07T07:47:25+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Is it haze? This nightly burning smell is more likely linked to peatland fires from the North #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdHIzTGNQZEtvT2hSTUtzZktCTDJiNXZiYlhZbi1FQ0Rsa19pUHB3clF3NWFxNUFISGt2SDRqSkJuYl9VZzBLUlRNaFA4aXN3eUlWZGoxQ3lNbVVidUwycE1xZHJyUzFvM19nRlVramh4bnl1WlNFRmdLcnhzNXBSQzE4SnRGUUZfNk5NanNUbFRjRXhidWlMU3oxbkJsdDNNenA1UE5CSGFiZmN3clJsVzA0Yk5teWdZTW14LVpyRmFiV1lSRG52OE80dUJ5MlQtOXhiNE1hVUpxRmdRSmUyVzN3TTI5aUR5TkxINWJ6WVZRQ0Z3OUFjV0p6Ry1hRW5oX0E?oc=5",
-          "published": "2026-12-06T02:22:12+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ0JHdU5iSW85RmxIN3ZyWmR2TVlYNTN3TTgyTmo2endMN0wtNFFoMXF3XzlHajJQQWZfdWFUbWFTWFBReEk4T0h2ZVdDRjRZR3hKZHloRGFiUFFxWUhCTWFKaDZ6RHBhbzUwbldDY3lQTlBjNi1lMnBqMUVfMU5ZZV9feDVtVzNHWVpYRWg5WGRTeFAydGhNd2hVaGxRMnA2T1FxdG90NDhVQnZURjI0eFlTMGtvV1RsSklEbHoySzRzQllveXpQWjhHSWlvdzd1dGwtQVotRlJ5b3hGQ0k5ak9WX0h0bW9USUJVUjJEOFNnbUYyNHZwdW9Pd1ptZUlP?oc=5",
-          "published": "2026-12-06T01:39:13+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Heat, haze and El Niño: What Singapore needs to know",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUlraUE1ZVNLNW9wa1hCeGRkQnp1ZVFSajI3NVV5NGUxS2oxc0tyVXlpSUpEYjltMmtrNUREdTdyX1BHZ0hpUzR0R19PNHhQWDdJOHJWQ3FoYlljZjNrdHg4RHRFdVVLUWdXby1zWmRNZUdOV1pJcHVlY1dCMkhUMWNkZ054b0IzRHNjMzFObXZoMUhLbmJaMkxfSVRZUVB5SmtnZG9aa2JYZkJ4WEpkRlp6NkxVV2pMTE1pT0s4SXlZZU5mRjI3YWFEUDJOaWsyZ2NTVE11OVFjdw?oc=5",
-          "published": "2026-12-06T00:58:18+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRVNYaEh0NnFMdkhSMGJtWGxsMjhoWVJuRlBxM2U1ZU1YTldjVjgtRFZteGxUNEF6S2lUdXBUcU5nOXl3S2pHTWdUbUtibHN4dkZ2NnNhUXdJeUx6N1d4bDliSUVZQXpBOWxlQnA2d3pHQ0pPQ0Q2QnVMZ0ZYTzFtM0gycEczZkY1aFg3bEdDajFDSUJ4eVEycWYwcGtaU1JyTDFkVzg2bEV0UU1SajllQk9sYjlQVktZRlB2NkxZQkgzZV8zenVXMEg2MG1WdWU0QVMybW9tbnNCcVRTcGFPSnkwUHlJRlFrNW1KN1FrMl9lcmFaTzVRbE5UYi0tYVVJYjJJ?oc=5",
-          "published": "2026-12-05T23:45:42+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #HazeHealth: PM2.5 settling on our food, could be as damaging to your health as micro-plastics #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNemM2bUVLZEk1ODJHVko1Ym9mVHdSenRjU21TZzVENGhpOXc1NFN0M0wyY0tEM2U2WmpGdnlUWE8tYUNScmF0MHJuMFAtdEwyUU5ST3JEaHFEWWVFRTZoMzloeXBZOGNKc1lzaVdsSW9paUVlU1VqUlA3ckVFbExQeXh4cjVWZVpPQXoxTjhpZUJfa3NLLXhnWDEtTXV2TTlVOWx0Z3JjSGpWdWRCRnBYajl4Q1A3QzdaRnJsdVFZNlJCYWVZV3pkQmNjLTREREZ3ZGpjSC1IMUdfZThuUDhsQkRGWkRuLUlveFQwTUlrUVM4SEJEWlBHWWlnckdseE5EQXg4U3AwY3pURVczcWc?oc=5",
-          "published": "2026-12-05T21:37:21+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: It's hazy, would you rather be working from home during this period?",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX2lFeEJTeXM0WW1qb3Rray03Z3pUd3o2RUJRMEhsQTZJdjNCUVlOOXZnZ2hnd2hzTWx5dURicERpMS1XTnd0Q3o5Sll3aUxOUFlRY244dzBTaDdRYUFYRGhRbnM1OG9INVBEYjVSSmZLNkhVNHpndkhuZ3RlaUlnZ1pjbE1NYVZWdDlRaGhxMEFMTkE3ZzNCX05ZRXUtb0liZUZCeEs0YmtlQ3h1eEdDUkpqZFQtUjAzNEJZOS12Q2JZcTByTG1FXzFqeC1hbzIxLXdXREZaR09NWExFU1dZS2lYMHJvcFRXeWJWNEF0Yw?oc=5",
-          "published": "2026-12-05T20:40:16+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-12T13:51:39.200219+00:00",
+      "fetchedAt": "2026-12-13T11:55:18.299199+00:00",
       "available": true,
       "items": [
+        {
+          "title": "Bangkok calls for two days of working from home as air quality remains unhealthy",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNrUlFIZXI1cWh2SDdaTHBidHVod2ZVR0VBd2otempCa1htZ3lYdklzMXdVUGhuNm9QLXV2VGhGVW9EQ0tOMjd0dmxSbnFlS19LakxSTlVqbnBrbHFvQVJBRklBYXZZYmpfemgtUWhhV0tHRjJ6ZkZSZmM1Mmg1Q1hxcFhQUjFRYWdBTnJvMjJwTkFLOHBFSTQyMGk3SUNlTjBxb3h2dHFELVlyV3BtNUhGOEhYU2NEbGg3QUdyNA?oc=5",
+          "published": "2026-12-13T03:58:00+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
         {
           "title": "NEA issues fresh notices to 10 Singapore-based companies under haze law",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1ZWLTBBNHRQN2s3QnVfQW5xZVF6Uk9jVVFpdEQzclhjNGxlLWJjYzJSWUtlelRyNWtMSmJEbEQwSDFncWRlTjVKNUcyRndOTTRVRHNyc2REVWxaaHNURVZnRm50X1BjS0V1X3ZTbDZrTEh3cmt4dzhjQTA2UTJjUTJidzRScHF2LUJEU0ZPQkFzQ3h3MTBoVzFDMnBRdkNyQ2IzNFFGbDBLUFB2MnZONU1PXzhjTEVUVlRrdFI2WQ?oc=5",
