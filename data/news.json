@@ -1,19 +1,12 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T18:34:46.592692+00:00",
+  "checkedAt": "2026-12-16T11:09:36.011920+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-15T18:34:46.592692+00:00",
+      "fetchedAt": "2026-12-16T11:09:36.011920+00:00",
       "available": true,
       "items": [
-        {
-          "title": "Deep Dive Podcast - Making companies behind the haze pay: Can Singapore succeed?",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXVHRGlGZE5IbDdyUmtuS0x6cHJzQVNWbklzdHFoakJ5UF9TS3pPTkVYcEhGbEJuNU1ielc1MU1qaUhZa3dQQ1ZNX214aHMtZTdPdDc5UXlwMm1LUUpKT3ZtTm8yQWlzMEQtYmNwSjJ2TzVfMVhjS0VNaVF1c25EeXV0V0p2ME5IakRIVGVkSmxuUUp0OXhfT3FUbWlhMkVPS285VXU5VGkzXzc1T0ttS21XbkZQVkhqdzQxWXRsSjczSDNVXzZWQXF0M0dldklZbFlTQ3FieEhvS05yT0tza1FZWW1kQWs?oc=5",
-          "published": "2026-12-11T08:52:45+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
         {
           "title": "Palm oil producers Bumitama Agri, Golden Agri say NEA is probing them over possible haze-related offences",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkdJWnNBY2NtNm5Mb29odDA1YklDdTEtU3NSNWtWWml2NEFHQl9fWlhqQURWZ04tZXhJTzB2NWtYemo0T2JvVHluTUwxcnB1WjhYYnptalV4SF9lZjFzWHVwVzBrOTU1anlVcUdKTDNUdEhEYllRNU85cWFzQVJBczJiLXU0TVJtV0tYUWl1N2JMWW1VbHo0?oc=5",
@@ -25,7 +18,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-15T18:34:46.592692+00:00",
+      "fetchedAt": "2026-12-16T11:09:36.011920+00:00",
       "available": true,
       "items": [
         {
