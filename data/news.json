@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T04:50:27.186335+00:00",
+  "checkedAt": "2026-12-17T11:27:54.764532+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-17T04:50:27.186335+00:00",
+      "fetchedAt": "2026-12-17T11:27:54.764532+00:00",
       "available": true,
       "items": [
         {
@@ -18,7 +18,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-17T04:50:27.186335+00:00",
+      "fetchedAt": "2026-12-17T11:27:54.764532+00:00",
       "available": true,
       "items": [
         {
@@ -39,13 +39,6 @@
           "title": "NEA investigating Bumitama Agri for possible haze-related offences",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2JyRV9weDYzX1F4OTNkeVUwZ2RoZ0pqNnJYcWxDVVEzdnV5LUs2QkNuZVZVV2lJSGh1QWc3dGJRbFc5b0V1ZkxyX09TUFRRaGJzS1RHZmRETVpYRG9qTHdUUzFpNlhMUk0wM2l0SVYxb1REVTlnRGtfelRZcjdwandYWEY1WjNaWFVDT214UGRXalZVTW5tOTFkY3B1MFplUWp5VnZ3dWs?oc=5",
           "published": "2026-12-10T12:31:00+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "‘Haze’ tops Singaporeans’ 2026 Google searches",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTRHa2lnODMzalFLRFpDVjd2V3ByR1RvVjFXcjlNMnNfMnJhZzU2OHlubEFMRDhxUXEwVXQ3UjMzdm02UFpkaE9pNmdOMFRGQng1WlJXNi1YbUV0QlczVm5ULUUwWmhvRUxiMEtMcG9HRGhaN3I5V3lFNVFWNWNFU1h2NFdYbElzZUlwVkFMVQ?oc=5",
-          "published": "2026-12-10T06:00:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
