@@ -1,16 +1,24 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T04:09:27.227937+00:00",
+  "checkedAt": "2026-12-18T10:56:56.669293+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-18T04:09:27.227937+00:00",
+      "fetchedAt": "2026-12-18T10:56:56.669293+00:00",
       "available": true,
-      "items": []
+      "items": [
+        {
+          "title": "CNA938 Rewind - Singapore haze: What PSI and PM2.5 readings really mean for your health",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTjREY0dxbnV5Z19qRFZHVTNBWGhsLVBSTmw1YzJUS05fWUVwVlZiLUVGYks2emlCa0ZzSlJYakw5czZ6aTNWVVNZSkE2SU1vOVVYMjcwTnJvaTJoVWJOVlRfejluZDltSnAyZDItSjl2dUYxRzd6Q0ItaVlsUkxZVTRHS3NjT3d0WkxvRXJnZkRlYzhHc2dPUWpCUW5tdFk5N3FlQmwtWU82WVAwVkdiVkU2LTQtUHhsXzVuM21oWjRRRkFaSFFsM1FoYU9CMnBId2VvXzJSY3oxRjdxQ3Vfb0dkY1k1NndCRG90QndsMGV1Zw?oc=5",
+          "published": "2026-12-18T04:08:17+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        }
+      ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-18T04:09:27.227937+00:00",
+      "fetchedAt": "2026-12-18T10:56:56.669293+00:00",
       "available": true,
       "items": [
         {
