@@ -1,24 +1,16 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T11:27:54.764532+00:00",
+  "checkedAt": "2026-12-18T04:09:27.227937+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-17T11:27:54.764532+00:00",
+      "fetchedAt": "2026-12-18T04:09:27.227937+00:00",
       "available": true,
-      "items": [
-        {
-          "title": "Palm oil producers Bumitama Agri, Golden Agri say NEA is probing them over possible haze-related offences",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZkdJWnNBY2NtNm5Mb29odDA1YklDdTEtU3NSNWtWWml2NEFHQl9fWlhqQURWZ04tZXhJTzB2NWtYemo0T2JvVHluTUwxcnB1WjhYYnptalV4SF9lZjFzWHVwVzBrOTU1anlVcUdKTDNUdEhEYllRNU85cWFzQVJBczJiLXU0TVJtV0tYUWl1N2JMWW1VbHo0?oc=5",
-          "published": "2026-12-10T14:10:00+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        }
-      ]
+      "items": []
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-17T11:27:54.764532+00:00",
+      "fetchedAt": "2026-12-18T04:09:27.227937+00:00",
       "available": true,
       "items": [
         {
@@ -32,13 +24,6 @@
           "title": "NEA issues fresh notices to 10 Singapore-based companies under haze law",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1ZWLTBBNHRQN2s3QnVfQW5xZVF6Uk9jVVFpdEQzclhjNGxlLWJjYzJSWUtlelRyNWtMSmJEbEQwSDFncWRlTjVKNUcyRndOTTRVRHNyc2REVWxaaHNURVZnRm50X1BjS0V1X3ZTbDZrTEh3cmt4dzhjQTA2UTJjUTJidzRScHF2LUJEU0ZPQkFzQ3h3MTBoVzFDMnBRdkNyQ2IzNFFGbDBLUFB2MnZONU1PXzhjTEVUVlRrdFI2WQ?oc=5",
           "published": "2026-12-11T13:25:00+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "NEA investigating Bumitama Agri for possible haze-related offences",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2JyRV9weDYzX1F4OTNkeVUwZ2RoZ0pqNnJYcWxDVVEzdnV5LUs2QkNuZVZVV2lJSGh1QWc3dGJRbFc5b0V1ZkxyX09TUFRRaGJzS1RHZmRETVpYRG9qTHdUUzFpNlhMUk0wM2l0SVYxb1REVTlnRGtfelRZcjdwandYWEY1WjNaWFVDT214UGRXalZVTW5tOTFkY3B1MFplUWp5VnZ3dWs?oc=5",
-          "published": "2026-12-10T12:31:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
