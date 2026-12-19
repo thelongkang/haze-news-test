@@ -1,16 +1,30 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T10:28:29.674929+00:00",
+  "checkedAt": "2026-12-19T15:41:30.034651+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-19T10:28:29.674929+00:00",
+      "fetchedAt": "2026-12-19T15:41:30.034651+00:00",
       "available": true,
       "items": [
         {
+          "title": "Transboundary haze this year raises questions over how to hold those responsible to account",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRnViT3NENlVGMkNVMlBqZFh0TlBGanJhNkExSjNaWnhSbG1WbnlETUNSY2FFUDVuRmhPX1llWjhvYzBvVy05clE4aE9JYkxqbDZBemZqMmNwVU1Hc2RfVy1YajU0aERRdy1hQ3c2Wmh3d2tsSnVMZmJVYm0tUmczZ1puUFMtUl9JczAtN1Vfa0dkTFlOU29rRS1QMVZhWmNYZFZFdHJLaWd3Q0hoa3Nsdkh2ZnhlU0V5d3FRSlo2bmxUUmZr?oc=5",
+          "published": "2026-12-19T15:07:13+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQlhiSHQ3MDVQWnJKWTMxa1FKd2wyelB4dklJQTBndEppMDduUEkwN0FVdkNZWHN5cDJCRUhrMHlkbnN3YVZ0bi1zS0FOb2Y3N2NKZzVXc1ZwSXFjRzJ5bzY4aDlDVjFVUnVOS3pVQUFMTkFkZUlSVjJ2dTVGYUVsUTlXbnpnM3k5eE1SSFdJTTNkZ2pRVjZKWHdialBaTXJEbEp6N01BVDlrY2lDUXc0S1BVYWJIT3owUkJBZnl3REgzMHBGc1dXcm1rekEzQUg4QnJCYlZoczVtelVPZG5hMEdqMW54dHp5VEZiaGt1ckV1M2JkLXgxaV9uYUYtNjk0LXl5SA?oc=5",
+          "published": "2026-12-19T12:37:03+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
           "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPczRyWmYtYkRJZWVFcHltcEVkQ2Rhcm96MDVSbTNHSGptaEpzNXljRHhjT21xS0dxWnNLbTNzVGJGZ1JETVI4aHF6dnl2ZFhYYTNlUWZYekk2d0xfVk4tYVlSRW9yYTNrNzhWamFVdExZenpzV0g5QVdqeWlQWVNtei0zdHExSTVPOG9YWVE1RHh6bU1ISGlrWWpBNWhhWHVVRGNub2xYSC1iSlRwSTEwTGNNMjhjc2NRcE5oZHF6TXZMWWVOeURJZGJURWhnWDluWjhGTXAtR3JGMjQxT0xz?oc=5",
-          "published": "2026-12-18T20:45:27+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONmhWaVhZcUlJQzJpcVZVZnY1X1dNa3ZqUmhtSC1yaHZLRGh4TU80MUVxZmdqdkZ2QkJmQ1hpcGVTNlBiWnI1OUJsZDd2YWhiQ2cyUTZJZUlSNmtHMjNrVTI2TjVFM3RFS2xOY2JHWGQwLTFBeUptOFNVeFBIU1IzYW9zNzRxSlUyNVFLellkUDRiTFhhdkdiZHlCekJSVC1aQ0tMTEZkdnpCVkNJdjV4d3pFcHdJRjZUZ3RTTXd4YWRGNjhtSWY4M3NxMmREQ1ZPd2VhODRDT2NUdW1HaU1JQg?oc=5",
+          "published": "2026-12-19T08:27:39+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -46,16 +60,9 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-19T10:28:29.674929+00:00",
+      "fetchedAt": "2026-12-19T15:41:30.034651+00:00",
       "available": true,
       "items": [
-        {
-          "title": "Transboundary Haze Pollution Act: Can it stop the haze?",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRDdIeDNjenV4cmYyTnJGVEt3ckg5SktYTXZkMWEzSjRzTlM5OGZmODh5bzZpc2E1YkNERHRXb2hua2FUZlZMN2plMHZJMlBfd3BWZS1vQUpXTG1SOVE?oc=5",
-          "published": "2026-12-19T08:13:11+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
         {
           "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
