@@ -1,16 +1,30 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T04:03:31.209989+00:00",
+  "checkedAt": "2026-12-19T10:28:29.674929+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-19T04:03:31.209989+00:00",
+      "fetchedAt": "2026-12-19T10:28:29.674929+00:00",
       "available": true,
       "items": [
         {
+          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPczRyWmYtYkRJZWVFcHltcEVkQ2Rhcm96MDVSbTNHSGptaEpzNXljRHhjT21xS0dxWnNLbTNzVGJGZ1JETVI4aHF6dnl2ZFhYYTNlUWZYekk2d0xfVk4tYVlSRW9yYTNrNzhWamFVdExZenpzV0g5QVdqeWlQWVNtei0zdHExSTVPOG9YWVE1RHh6bU1ISGlrWWpBNWhhWHVVRGNub2xYSC1iSlRwSTEwTGNNMjhjc2NRcE5oZHF6TXZMWWVOeURJZGJURWhnWDluWjhGTXAtR3JGMjQxT0xz?oc=5",
+          "published": "2026-12-18T20:45:27+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
           "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQ1NWcjJnT2JNZmhadHZWbkNjSE5xQlV2bTJKZnduQ3VMcG9vM1Z2NHRxVEhkVXRGelRXeWQxajF3WUt6QWl5Q2dmYlBkVzZKWFBCajkzUG54cnZMSUtHT0VfaktUZzdPaGs0b0liQlhROGJhWG54RDBER1BVZl9MZHhaQURiTFRzNXl3dkFCekFKM0R5dmhOTWEtdnhtaTJsUmh2VjdueTlXNlRycml1MlNWSHZ3Y1dvc3FBWS1Rb0ZpVFZwUWU0X2o2eXFNM2ZadE5tVHhXc1pzTUt2RW1VckF4UVIzR1BYNm0tR1BCalp2WGZzR1ZkOU80U1d4OFU?oc=5",
-          "published": "2026-12-18T18:25:21+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLVlMTzJHWGZpWWFTMV8xQmxjRVpwM2hOOFlrQnZEUG5MRGVraURVb3ZSRFNkUDRqbEVzLTNVTU1DQkRRS3RYLWFQSWNaQzhjUS1RT3poVXo0b29NVzU2VWxCX3ZadE9tYTFaUFRsSTZwVFZkcmNwbjNxVkhic3hfcEdHRm9pOF95SU9RMFV2NDFtd21PcjV2UTdCVDBhVGRGRi05eE5WOVVBUzdqbHFMYzY1dGVIUDdyZDdCcXNab1hRanhYeGgzODR0bWJYSExITFUzVm12ZmkxTm5icWRLbUJEZG9NU3dPdVI0RXVMa1h1T05adVNhcFc2RVliWTA?oc=5",
+          "published": "2026-12-18T20:09:01+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLXRKSW1OeHFIWWZnR1hUa0p4ZjVkWXk0NUZCV0xzUVdZcTBDb0RadzlXakY4TExWM29qSnNqS1YyZkVrZldKZXFvTTJhSVE2cExWSU5GNFpPdFo0ZVN5U2JObkZZdXZiQk82WkFXZTh4Q3FjeXI0bnN4MlJ4cURIYlNhUGI1TEI0cjdUcHBQemx6TnhFaG03Y0lvQWw2aEZGYUFoc1ZBU3d1LXpXMWxRMjk1LXAzbWZheDhGUm9JT3JwTW1Ea0NWMFJjREJTc2RUZFp2M0lrVmRqWjVHMFlXQWZCUmVnX1ZVbVBhblU1WktmbUNJTnNCNVVfRkRpYlE3c2xB?oc=5",
+          "published": "2026-12-18T19:11:35+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -32,13 +46,13 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-19T04:03:31.209989+00:00",
+      "fetchedAt": "2026-12-19T10:28:29.674929+00:00",
       "available": true,
       "items": [
         {
-          "title": "Indonesia’s public also suffers during haze outbreaks: Shanmugam",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ObmV6TzhTeFNiWWYxbXhia1BYNHM1N01OM2huT09WYklwMHpmNG9Gc1Y0RjIwazJxR0d6ZU8wek9lTWlMc2F5VzZvOFhlME15UHlWN0h2NmkyT0VHcnc?oc=5",
-          "published": "2026-12-19T01:58:56+00:00",
+          "title": "Transboundary Haze Pollution Act: Can it stop the haze?",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRDdIeDNjenV4cmYyTnJGVEt3ckg5SktYTXZkMWEzSjRzTlM5OGZmODh5bzZpc2E1YkNERHRXb2hua2FUZlZMN2plMHZJMlBfd3BWZS1vQUpXTG1SOVE?oc=5",
+          "published": "2026-12-19T08:13:11+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
