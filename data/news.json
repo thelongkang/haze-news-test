@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T10:56:56.669293+00:00",
+  "checkedAt": "2026-12-19T04:03:31.209989+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-18T10:56:56.669293+00:00",
+      "fetchedAt": "2026-12-19T04:03:31.209989+00:00",
       "available": true,
       "items": [
+        {
+          "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQ1NWcjJnT2JNZmhadHZWbkNjSE5xQlV2bTJKZnduQ3VMcG9vM1Z2NHRxVEhkVXRGelRXeWQxajF3WUt6QWl5Q2dmYlBkVzZKWFBCajkzUG54cnZMSUtHT0VfaktUZzdPaGs0b0liQlhROGJhWG54RDBER1BVZl9MZHhaQURiTFRzNXl3dkFCekFKM0R5dmhOTWEtdnhtaTJsUmh2VjdueTlXNlRycml1MlNWSHZ3Y1dvc3FBWS1Rb0ZpVFZwUWU0X2o2eXFNM2ZadE5tVHhXc1pzTUt2RW1VckF4UVIzR1BYNm0tR1BCalp2WGZzR1ZkOU80U1d4OFU?oc=5",
+          "published": "2026-12-18T18:25:21+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Singapore haze: Why are people still going outdoors despite poor air quality?",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcHhZUUVqWnZBWUFOU0hsTTRoVE9iOWtpQmdXZTlpajhWbVFrVG5Qa1M5V0d0TlVxaEF0NzUxaHc2bmV1Uy1LZEpYZEE0UG4ydlhmUDhmalNISjlSWlh0dGdsSW5WMzJOaXhtVGNreHZvUmlhdnJ6ZnRRdmhxNjVxaW5FbWhJZVl5c1R1NWtxQjd4RmR5M0lyU1d6Vk9pX21LNFl5cHZIZ3prNlBIVDdPWE5Kc282TG9JcV90MkZJY3lkWlFVaVdvZ3pZd2p0M01KQ3V3d3ZMOEMzTVJ6OWJlcDFhSm1rUVZ5SnZzLXVFVUdVT1hVSjJiVS1ZN2JmTFE?oc=5",
+          "published": "2026-12-18T16:54:41+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - Singapore haze: What PSI and PM2.5 readings really mean for your health",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTjREY0dxbnV5Z19qRFZHVTNBWGhsLVBSTmw1YzJUS05fWUVwVlZiLUVGYks2emlCa0ZzSlJYakw5czZ6aTNWVVNZSkE2SU1vOVVYMjcwTnJvaTJoVWJOVlRfejluZDltSnAyZDItSjl2dUYxRzd6Q0ItaVlsUkxZVTRHS3NjT3d0WkxvRXJnZkRlYzhHc2dPUWpCUW5tdFk5N3FlQmwtWU82WVAwVkdiVkU2LTQtUHhsXzVuM21oWjRRRkFaSFFsM1FoYU9CMnBId2VvXzJSY3oxRjdxQ3Vfb0dkY1k1NndCRG90QndsMGV1Zw?oc=5",
@@ -18,9 +32,23 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-18T10:56:56.669293+00:00",
+      "fetchedAt": "2026-12-19T04:03:31.209989+00:00",
       "available": true,
       "items": [
+        {
+          "title": "Indonesia’s public also suffers during haze outbreaks: Shanmugam",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ObmV6TzhTeFNiWWYxbXhia1BYNHM1N01OM2huT09WYklwMHpmNG9Gc1Y0RjIwazJxR0d6ZU8wek9lTWlMc2F5VzZvOFhlME15UHlWN0h2NmkyT0VHcnc?oc=5",
+          "published": "2026-12-19T01:58:56+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
+          "published": "2026-12-18T10:22:42+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
         {
           "title": "Bangkok calls for two days of working from home as air quality remains unhealthy",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNrUlFIZXI1cWh2SDdaTHBidHVod2ZVR0VBd2otempCa1htZ3lYdklzMXdVUGhuNm9QLXV2VGhGVW9EQ0tOMjd0dmxSbnFlS19LakxSTlVqbnBrbHFvQVJBRklBYXZZYmpfemgtUWhhV0tHRjJ6ZkZSZmM1Mmg1Q1hxcFhQUjFRYWdBTnJvMjJwTkFLOHBFSTQyMGk3SUNlTjBxb3h2dHFELVlyV3BtNUhGOEhYU2NEbGg3QUdyNA?oc=5",
@@ -29,9 +57,9 @@
           "via": "Google News"
         },
         {
-          "title": "NEA issues fresh notices to 10 Singapore-based companies under haze law",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1ZWLTBBNHRQN2s3QnVfQW5xZVF6Uk9jVVFpdEQzclhjNGxlLWJjYzJSWUtlelRyNWtMSmJEbEQwSDFncWRlTjVKNUcyRndOTTRVRHNyc2REVWxaaHNURVZnRm50X1BjS0V1X3ZTbDZrTEh3cmt4dzhjQTA2UTJjUTJidzRScHF2LUJEU0ZPQkFzQ3h3MTBoVzFDMnBRdkNyQ2IzNFFGbDBLUFB2MnZONU1PXzhjTEVUVlRrdFI2WQ?oc=5",
-          "published": "2026-12-11T13:25:00+00:00",
+          "title": "Grace Fu on how Singapore will tackle haze situation with PSI exceeding 100",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZlZyREp1Tm1NSU5pRmk2Szg0U1UyQUFoQzVtWE9oaG9GVzR3akNBM0tuRF9YejViODAzUTYzcVpSR29tbmc0MGQtMFhfM1RhVUJSWlNiY1J1M2w2ZXc?oc=5",
+          "published": "2026-09-04T07:02:25+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
