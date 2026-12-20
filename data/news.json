@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T09:56:14.230319+00:00",
+  "checkedAt": "2026-12-20T15:35:21.502234+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-20T09:56:14.230319+00:00",
+      "fetchedAt": "2026-12-20T15:35:21.502234+00:00",
       "available": true,
       "items": [
         {
-          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeHNsTHhJWlRfUktCZ2haeWJONVhvNHNLcEtMdFlmZEwybWtETl9COGlkUm9aTkRvajhDZDB6dDVWeGJqMG56U3NNbGpsRzlCZS12QlRRZUR0ZnAwZXRRa01DU0dKLU1jVm5jcGdPZDl6Y0E3WF9tZUQwVzRaWDJvVkt2M1d5SHF0eWNtQi0xRzl3YnRubWxrd2wwc0JyODNnNG04d2M3aTY0MVZfd3FGTGFuWU5ULTYzeFFuVzBKWHBtejRKWnBHMUgxUl9CY3FXeTFkU29pQnBGbzJDTGZ4UWxFYWtDTzFjUS1ycVBaNEZTNEczRDVaUjI0X3Y1c1lzaURrVw?oc=5",
-          "published": "2026-12-20T00:13:59+00:00",
+          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYlhQakxQaXRqVHhYcVYtMXZ6czBtTjUwRVUxcTlrd0ZmUXZ1c2ZNb2NZRGtGZEt4eFBfS0FyaXVLWTlKempVMFlUQUpWMENYaDdDZTk0d21oMDNJYXpjMWFaTEZ4dExMNkhsLVNCOGN0MVlDdDJLMEU3bmd1RVRaNWNmZWtub0FoME5BdmhhdG9ZT3hNVjVidVZfOUdoWXZkdFY0Nlp2cHYwSHBGcElwblljaUR6TktNZkFfaUFQOE9IemFxajMzcHNSYkZQaHpHaDQtdUpobUxYb09tamFGcg?oc=5",
+          "published": "2026-12-20T07:04:07+00:00",
           "source": "CNA",
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRkVuc2owMnFBTmQ2N2FldUtvVTZYQlgyamtkdkhvYUppSUhTelU3NHVMQ1owQkF2VXFjSkJOQmN4SFh5Zl84amJEdk1MTjZ2Y1N1dzY3M0prN3BsZHVrakx3NURsbGU5bXZOVER0Tk9LeE9hSGhnbmVlYzJNWHZMblpiR3o0NjZfTUZ5X05EdllwaGVKVDBCNGl3ejE2YUI2RmhRWnNjZE0yUy05cHEwckk0cHZXYjRfeGdZYjExZVpUbGxRc3VuY1MydDR2V015SThuMjhBN2FISUJ5NWozVw?oc=5",
-          "published": "2026-12-19T23:16:54+00:00",
+          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeHNsTHhJWlRfUktCZ2haeWJONVhvNHNLcEtMdFlmZEwybWtETl9COGlkUm9aTkRvajhDZDB6dDVWeGJqMG56U3NNbGpsRzlCZS12QlRRZUR0ZnAwZXRRa01DU0dKLU1jVm5jcGdPZDl6Y0E3WF9tZUQwVzRaWDJvVkt2M1d5SHF0eWNtQi0xRzl3YnRubWxrd2wwc0JyODNnNG04d2M3aTY0MVZfd3FGTGFuWU5ULTYzeFFuVzBKWHBtejRKWnBHMUgxUl9CY3FXeTFkU29pQnBGbzJDTGZ4UWxFYWtDTzFjUS1ycVBaNEZTNEczRDVaUjI0X3Y1c1lzaURrVw?oc=5",
+          "published": "2026-12-20T00:13:59+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -74,13 +74,20 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-20T09:56:14.230319+00:00",
+      "fetchedAt": "2026-12-20T15:35:21.502234+00:00",
       "available": true,
       "items": [
         {
           "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
           "published": "2026-12-18T10:22:42+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "Stronger haze law will tackle Singapore’s 2 main challenges for enforcement",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oMnlmMHlERHVfMDZxV084aEhMTS1QRTdacHk3cERmemNhTnBJalRBZm50S1ZUZDRfNXRBeFcwTzhNRFZmcFhxSXRVdkpNUkQwbUhXVzg1cXZvbTR3aEE?oc=5",
+          "published": "2026-10-27T05:35:53+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
