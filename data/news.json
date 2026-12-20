@@ -1,12 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T15:41:30.034651+00:00",
+  "checkedAt": "2026-12-20T03:51:02.920136+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-19T15:41:30.034651+00:00",
+      "fetchedAt": "2026-12-20T03:51:02.920136+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeHNsTHhJWlRfUktCZ2haeWJONVhvNHNLcEtMdFlmZEwybWtETl9COGlkUm9aTkRvajhDZDB6dDVWeGJqMG56U3NNbGpsRzlCZS12QlRRZUR0ZnAwZXRRa01DU0dKLU1jVm5jcGdPZDl6Y0E3WF9tZUQwVzRaWDJvVkt2M1d5SHF0eWNtQi0xRzl3YnRubWxrd2wwc0JyODNnNG04d2M3aTY0MVZfd3FGTGFuWU5ULTYzeFFuVzBKWHBtejRKWnBHMUgxUl9CY3FXeTFkU29pQnBGbzJDTGZ4UWxFYWtDTzFjUS1ycVBaNEZTNEczRDVaUjI0X3Y1c1lzaURrVw?oc=5",
+          "published": "2026-12-20T00:13:59+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRkVuc2owMnFBTmQ2N2FldUtvVTZYQlgyamtkdkhvYUppSUhTelU3NHVMQ1owQkF2VXFjSkJOQmN4SFh5Zl84amJEdk1MTjZ2Y1N1dzY3M0prN3BsZHVrakx3NURsbGU5bXZOVER0Tk9LeE9hSGhnbmVlYzJNWHZMblpiR3o0NjZfTUZ5X05EdllwaGVKVDBCNGl3ejE2YUI2RmhRWnNjZE0yUy05cHEwckk0cHZXYjRfeGdZYjExZVpUbGxRc3VuY1MydDR2V015SThuMjhBN2FISUJ5NWozVw?oc=5",
+          "published": "2026-12-19T23:16:54+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Haze particles make you feel hot and tired, and can kick in 1hr after exposure #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZzE3YjdPbjhZY2hqNmtOLW42NElqUkhkSTlLOGJZcFRKY1liQTAwQ0VPNE14WlZpcGNvQnRVU1B3VEEtMl80OUxzRkoxd1VMR2lYSHoyWFhEREtzREVpaDBFS1AyTGN6dDJFdUlzOEV5QXJuOVNSWHVfbkdaZ2NKZ1B2MWlPZ2NQalI4a3ZMc0lLTVVQUXo4UFpEV2RQaDlDakdRekNyQUxFMndMeHpMd1ZfZXd0a0lHWDRld0JodVdONnpYOUdyX3lwNlhiRTVIZmR2ZEdiMmd6ZzNpMU51NS1mMmNtUW80a0UwNXBoQ2c5aHUyMW9wWGFFQXdjSzJEOVRYb0g1eXhqWTEx?oc=5",
+          "published": "2026-12-19T20:53:35+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "Transboundary haze this year raises questions over how to hold those responsible to account",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRnViT3NENlVGMkNVMlBqZFh0TlBGanJhNkExSjNaWnhSbG1WbnlETUNSY2FFUDVuRmhPX1llWjhvYzBvVy05clE4aE9JYkxqbDZBemZqMmNwVU1Hc2RfVy1YajU0aERRdy1hQ3c2Wmh3d2tsSnVMZmJVYm0tUmczZ1puUFMtUl9JczAtN1Vfa0dkTFlOU29rRS1QMVZhWmNYZFZFdHJLaWd3Q0hoa3Nsdkh2ZnhlU0V5d3FRSlo2bmxUUmZr?oc=5",
@@ -22,9 +43,9 @@
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONmhWaVhZcUlJQzJpcVZVZnY1X1dNa3ZqUmhtSC1yaHZLRGh4TU80MUVxZmdqdkZ2QkJmQ1hpcGVTNlBiWnI1OUJsZDd2YWhiQ2cyUTZJZUlSNmtHMjNrVTI2TjVFM3RFS2xOY2JHWGQwLTFBeUptOFNVeFBIU1IzYW9zNzRxSlUyNVFLellkUDRiTFhhdkdiZHlCekJSVC1aQ0tMTEZkdnpCVkNJdjV4d3pFcHdJRjZUZ3RTTXd4YWRGNjhtSWY4M3NxMmREQ1ZPd2VhODRDT2NUdW1HaU1JQg?oc=5",
-          "published": "2026-12-19T08:27:39+00:00",
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTVhlNy1QMngzQ3BWUkw1bmN1YmdGeTBZQ1pVUGJRRm5xTndFNTk3T3dsRjNSMmxDQWtFb1JMMERsTi0yTkJvaHl3em5GdmVUaUViV0FxX2lSWkF2cklJaE9zQS1NY0RxRGRMY3c4ZWRnZmdmdHhoQXI5Rnk2MGMxOW9ZZmk4S3NvY0ltbmtrUDVOTHEwZmdYcnFnUm44UEhEcVpUSExwWGNnUTBPdzEwT2xZT0RLMVMwdXVmRjN4b2VFWndzVmUxc0NJb1VRWGJmUmcyOVZJeU1MQnAxYTFN?oc=5",
+          "published": "2026-12-19T07:48:20+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -32,13 +53,6 @@
           "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLVlMTzJHWGZpWWFTMV8xQmxjRVpwM2hOOFlrQnZEUG5MRGVraURVb3ZSRFNkUDRqbEVzLTNVTU1DQkRRS3RYLWFQSWNaQzhjUS1RT3poVXo0b29NVzU2VWxCX3ZadE9tYTFaUFRsSTZwVFZkcmNwbjNxVkhic3hfcEdHRm9pOF95SU9RMFV2NDFtd21PcjV2UTdCVDBhVGRGRi05eE5WOVVBUzdqbHFMYzY1dGVIUDdyZDdCcXNab1hRanhYeGgzODR0bWJYSExITFUzVm12ZmkxTm5icWRLbUJEZG9NU3dPdVI0RXVMa1h1T05adVNhcFc2RVliWTA?oc=5",
           "published": "2026-12-18T20:09:01+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLXRKSW1OeHFIWWZnR1hUa0p4ZjVkWXk0NUZCV0xzUVdZcTBDb0RadzlXakY4TExWM29qSnNqS1YyZkVrZldKZXFvTTJhSVE2cExWSU5GNFpPdFo0ZVN5U2JObkZZdXZiQk82WkFXZTh4Q3FjeXI0bnN4MlJ4cURIYlNhUGI1TEI0cjdUcHBQemx6TnhFaG03Y0lvQWw2aEZGYUFoc1ZBU3d1LXpXMWxRMjk1LXAzbWZheDhGUm9JT3JwTW1Ea0NWMFJjREJTc2RUZFp2M0lrVmRqWjVHMFlXQWZCUmVnX1ZVbVBhblU1WktmbUNJTnNCNVVfRkRpYlE3c2xB?oc=5",
-          "published": "2026-12-18T19:11:35+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -60,7 +74,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-19T15:41:30.034651+00:00",
+      "fetchedAt": "2026-12-20T03:51:02.920136+00:00",
       "available": true,
       "items": [
         {
