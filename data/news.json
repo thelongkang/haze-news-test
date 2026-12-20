@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T03:51:02.920136+00:00",
+  "checkedAt": "2026-12-20T09:56:14.230319+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-20T03:51:02.920136+00:00",
+      "fetchedAt": "2026-12-20T09:56:14.230319+00:00",
       "available": true,
       "items": [
         {
@@ -74,20 +74,13 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-20T03:51:02.920136+00:00",
+      "fetchedAt": "2026-12-20T09:56:14.230319+00:00",
       "available": true,
       "items": [
         {
           "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
           "published": "2026-12-18T10:22:42+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Bangkok calls for two days of working from home as air quality remains unhealthy",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNrUlFIZXI1cWh2SDdaTHBidHVod2ZVR0VBd2otempCa1htZ3lYdklzMXdVUGhuNm9QLXV2VGhGVW9EQ0tOMjd0dmxSbnFlS19LakxSTlVqbnBrbHFvQVJBRklBYXZZYmpfemgtUWhhV0tHRjJ6ZkZSZmM1Mmg1Q1hxcFhQUjFRYWdBTnJvMjJwTkFLOHBFSTQyMGk3SUNlTjBxb3h2dHFELVlyV3BtNUhGOEhYU2NEbGg3QUdyNA?oc=5",
-          "published": "2026-12-13T03:58:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
