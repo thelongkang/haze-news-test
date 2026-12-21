@@ -1,30 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T15:35:21.502234+00:00",
+  "checkedAt": "2026-12-21T12:38:35.581477+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-20T15:35:21.502234+00:00",
+      "fetchedAt": "2026-12-21T12:38:35.581477+00:00",
       "available": true,
       "items": [
         {
-          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYlhQakxQaXRqVHhYcVYtMXZ6czBtTjUwRVUxcTlrd0ZmUXZ1c2ZNb2NZRGtGZEt4eFBfS0FyaXVLWTlKempVMFlUQUpWMENYaDdDZTk0d21oMDNJYXpjMWFaTEZ4dExMNkhsLVNCOGN0MVlDdDJLMEU3bmd1RVRaNWNmZWtub0FoME5BdmhhdG9ZT3hNVjVidVZfOUdoWXZkdFY0Nlp2cHYwSHBGcElwblljaUR6TktNZkFfaUFQOE9IemFxajMzcHNSYkZQaHpHaDQtdUpobUxYb09tamFGcg?oc=5",
-          "published": "2026-12-20T07:04:07+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
           "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeHNsTHhJWlRfUktCZ2haeWJONVhvNHNLcEtMdFlmZEwybWtETl9COGlkUm9aTkRvajhDZDB6dDVWeGJqMG56U3NNbGpsRzlCZS12QlRRZUR0ZnAwZXRRa01DU0dKLU1jVm5jcGdPZDl6Y0E3WF9tZUQwVzRaWDJvVkt2M1d5SHF0eWNtQi0xRzl3YnRubWxrd2wwc0JyODNnNG04d2M3aTY0MVZfd3FGTGFuWU5ULTYzeFFuVzBKWHBtejRKWnBHMUgxUl9CY3FXeTFkU29pQnBGbzJDTGZ4UWxFYWtDTzFjUS1ycVBaNEZTNEczRDVaUjI0X3Y1c1lzaURrVw?oc=5",
-          "published": "2026-12-20T00:13:59+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVURVeUd6cl9xMVVhU09NNTdZQzJLd1MzeG1FX0JrYW5OaG91X0p2RDczbEIxT1NTNGZicWtZb1lWeU1NSG5rSHBPejhsSWJDQVpRR1R5VWhVRXVVcXdUeHI5NGVaa0F3Y3p2TnA5NzA5VnZSZ29fcnY3SklCbzc5ZDJBX0hUZ1MwT1J6Vm1abFpVVWxUVDg3ckhYMzdyQTZLUDkyMzQ1dEE1eHhpYkZjVm9WaVVXUGpUNmd5NGphTHJMLXpGZFJVNlZMRDkwUjJ0eTVESGl5bm5IcHlhN0JlOWxnVVpkZHN0YkJpNGdZZ3RnSk9YSzFzTUdyQkJXektBNEg0TA?oc=5",
+          "published": "2026-12-20T20:40:48+00:00",
           "source": "CNA",
           "via": "Google News"
         },
         {
           "title": "CNA938 Rewind - Haze particles make you feel hot and tired, and can kick in 1hr after exposure #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZzE3YjdPbjhZY2hqNmtOLW42NElqUkhkSTlLOGJZcFRKY1liQTAwQ0VPNE14WlZpcGNvQnRVU1B3VEEtMl80OUxzRkoxd1VMR2lYSHoyWFhEREtzREVpaDBFS1AyTGN6dDJFdUlzOEV5QXJuOVNSWHVfbkdaZ2NKZ1B2MWlPZ2NQalI4a3ZMc0lLTVVQUXo4UFpEV2RQaDlDakdRekNyQUxFMndMeHpMd1ZfZXd0a0lHWDRld0JodVdONnpYOUdyX3lwNlhiRTVIZmR2ZEdiMmd6ZzNpMU51NS1mMmNtUW80a0UwNXBoQ2c5aHUyMW9wWGFFQXdjSzJEOVRYb0g1eXhqWTEx?oc=5",
-          "published": "2026-12-19T20:53:35+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOHZHSEV4YWpMU0xkdlFuRm9vaGh0VlJSTjJlTFd4cEw5MXR4Zk8tQjZTQUVUOG1zRURLeHBaSWFEUTVTa1EwRldFZmdSQTA4bERXU1VpcFlPV3B2bmRsMHN6dGdfTjRaVXFaa0lKRXpSOWl2YW5vSkRWcDgwNTc0VWItUGZ4MHI5WFlpU01YR0lCN2VNWWRqUWx1V3Q5c1FXTjNYVlhHZ0xmQjVidlV6bEdDSkNnWmhsT01Qek02RlN0SWI3b2UyaTByVDZBTWF3eFhMUldIUkdfWFFuY3J2U0FmMmFxdEJnTGt6QVJNbTFwUzE2RFdJNFI1RkxYYTRXYnY4cTNmS2tYM0RQ?oc=5",
+          "published": "2026-12-20T17:15:12+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Haze and business in Singapore: The cost, risks and readiness challenge",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWlJZYXNGR2dfYjVWZ3BaN2FuTVU4Sm9pREVXNEZjTWxKRTZCUkVDcGJrN2ZkQUNkZkIzUDdxOGRZMHZpc1BoUnZTMnN0UE1ZN3BsZ0ljWXhZQ08yVXNoNUFJMC1HY2o1YjNfZGVkQTZoa0xPVmVyUWpmLVgtemdUYkpJNVVtcXJ2dkRmcENHdFhvOXZ1b2h6LTlJbXQ2V21MQVVkbnJ4ZlZ6VDFxUnFzU0VUc1lTN2JOeTJGQzdiMk9pa2t4VUxKYUkzX1R4YURadDRreVd6RVV5Ri02VHZqeDdyOWFCbG80cVRJWnRBZWhvZw?oc=5",
+          "published": "2026-12-20T09:19:20+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYlhQakxQaXRqVHhYcVYtMXZ6czBtTjUwRVUxcTlrd0ZmUXZ1c2ZNb2NZRGtGZEt4eFBfS0FyaXVLWTlKempVMFlUQUpWMENYaDdDZTk0d21oMDNJYXpjMWFaTEZ4dExMNkhsLVNCOGN0MVlDdDJLMEU3bmd1RVRaNWNmZWtub0FoME5BdmhhdG9ZT3hNVjVidVZfOUdoWXZkdFY0Nlp2cHYwSHBGcElwblljaUR6TktNZkFfaUFQOE9IemFxajMzcHNSYkZQaHpHaDQtdUpobUxYb09tamFGcg?oc=5",
+          "published": "2026-12-20T07:04:07+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -74,7 +81,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-20T15:35:21.502234+00:00",
+      "fetchedAt": "2026-12-21T12:38:35.581477+00:00",
       "available": true,
       "items": [
         {
@@ -88,13 +95,6 @@
           "title": "Stronger haze law will tackle Singapore’s 2 main challenges for enforcement",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oMnlmMHlERHVfMDZxV084aEhMTS1QRTdacHk3cERmemNhTnBJalRBZm50S1ZUZDRfNXRBeFcwTzhNRFZmcFhxSXRVdkpNUkQwbUhXVzg1cXZvbTR3aEE?oc=5",
           "published": "2026-10-27T05:35:53+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "Grace Fu on how Singapore will tackle haze situation with PSI exceeding 100",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoZlZyREp1Tm1NSU5pRmk2Szg0U1UyQUFoQzVtWE9oaG9GVzR3akNBM0tuRF9YejViODAzUTYzcVpSR29tbmc0MGQtMFhfM1RhVUJSWlNiY1J1M2w2ZXc?oc=5",
-          "published": "2026-09-04T07:02:25+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
