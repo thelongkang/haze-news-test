@@ -1,23 +1,65 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T12:38:35.581477+00:00",
+  "checkedAt": "2026-12-22T05:44:08.675051+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-21T12:38:35.581477+00:00",
+      "fetchedAt": "2026-12-22T05:44:08.675051+00:00",
       "available": true,
       "items": [
         {
-          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVURVeUd6cl9xMVVhU09NNTdZQzJLd1MzeG1FX0JrYW5OaG91X0p2RDczbEIxT1NTNGZicWtZb1lWeU1NSG5rSHBPejhsSWJDQVpRR1R5VWhVRXVVcXdUeHI5NGVaa0F3Y3p2TnA5NzA5VnZSZ29fcnY3SklCbzc5ZDJBX0hUZ1MwT1J6Vm1abFpVVWxUVDg3ckhYMzdyQTZLUDkyMzQ1dEE1eHhpYkZjVm9WaVVXUGpUNmd5NGphTHJMLXpGZFJVNlZMRDkwUjJ0eTVESGl5bm5IcHlhN0JlOWxnVVpkZHN0YkJpNGdZZ3RnSk9YSzFzTUdyQkJXektBNEg0TA?oc=5",
-          "published": "2026-12-20T20:40:48+00:00",
+          "title": "CNA938 Rewind - Haze particles make you feel hot and tired, and can kick in 1hr after exposure #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNOThUalMwVjVaLWNyOHlyQXRIQ1VsUFEwSjdNUVBUY2NfQU5qUzRGVkU0Smo1b2Y3UjI3NXdwZEJ2aHZCSnNQeVQxVTE3UVoxbm1lN3pfVTV1Ym1ydnd6YkxDZkZla0FOcVhNb3hubEs1eXRqb3B6a1RvVWRwZkJuX2UyWjhPcWdfYmQyTmJOcXpPQnlFdDdMWnYzZFRDVkQxX0M4NERDWFNoVWN3UlpxenJaT2JyS1h4dEpWbjF3N1NPYW50XzVNLTlNMEl4QWF4QVYtRGdRWkJwQ2dncE1UeFEycEZXSjFRVVhQUDFiNWc0WDJJZGpUQm4zUXhvaWVxYmo2NkR2OGNoQ0Rn?oc=5",
+          "published": "2026-12-21T22:37:48+00:00",
           "source": "CNA",
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - Haze particles make you feel hot and tired, and can kick in 1hr after exposure #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOHZHSEV4YWpMU0xkdlFuRm9vaGh0VlJSTjJlTFd4cEw5MXR4Zk8tQjZTQUVUOG1zRURLeHBaSWFEUTVTa1EwRldFZmdSQTA4bERXU1VpcFlPV3B2bmRsMHN6dGdfTjRaVXFaa0lKRXpSOWl2YW5vSkRWcDgwNTc0VWItUGZ4MHI5WFlpU01YR0lCN2VNWWRqUWx1V3Q5c1FXTjNYVlhHZ0xmQjVidlV6bEdDSkNnWmhsT01Qek02RlN0SWI3b2UyaTByVDZBTWF3eFhMUldIUkdfWFFuY3J2U0FmMmFxdEJnTGt6QVJNbTFwUzE2RFdJNFI1RkxYYTRXYnY4cTNmS2tYM0RQ?oc=5",
-          "published": "2026-12-20T17:15:12+00:00",
+          "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOODNQMDk4cExJMGYxNWlDc0VVTVh2S3lYSjAtQnRJNWxxSm52RVdHcmUya1ZKaDctMG53OEpRWVg2ZGZPWndOLUxqcHNsUFRzSzh5MjB6S0xEVWZiLW9RRUg4czlEc2FmUnMtWmpxRHZQcmk3VXA5ejYwajhtc1Q4WU9OU3BRai1YeTZxR2xjUFJFWS14OU9rV1VVUF8yUGl0c3BjNGI3ZkJKNmpCRkdaVmNnVkVEMGM3aTR4RDNVX1VUeC0wQTRTUkE4UnRIa0RlSFhodWxDR1BFUzV6MU5jS0tYQUM4WXNCM01QcXRKNzZiQmZPOGdGcHl3RV9qWG8?oc=5",
+          "published": "2026-12-21T22:01:37+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDZqWWxhQXY1Ry1JbFJCY09ndXEyMDZGY1pNTVByb0ZVZlFZVHRZWEJla2tkTTlmOGtmTEM3RU1NbjhLdEJzRVNzTjRGOFVYNDhHd2RISHNmMmIwck10a29qM1BScFhmUDNpVmtBTDVqXzBNbTE5ZjVzMm9hWUFJM2VoZFBGaTZmZms5QU82ZFc4WTlXZmRTc0RlcnNEcWRVOER6OXJ1dFh2cktHd044UFpkZi11X09lNnFIekxGTmNoeFl6RGZ6NzVsVGJ4V1d4TDVuWFZGZEthOHo1YWVLck5B?oc=5",
+          "published": "2026-12-21T20:33:07+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is it haze? This nightly burning smell is more likely linked to peatland fires from the North #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZERUWWMyWkNJRHZrNVRzOFlKY2tDM0l4bmNYSVdDMk10NjQ0ckRodTVucWc3a3kwZDd3bjZrTzJtN05LSjZ0bE5RX05zdmVXd2JmMTBGU096NXc0LWo5VnZ5SEFLRmh2RDNEMXF3aGppUEVYRERJbkgzWHlZQVpoSmxfYlFxekJhR19qc0Nock9tVkNpWm9NeTkyS3M0alhfYmQyanFLcFB4U2Z3LXFzVHRfdHlVNjVIX2NmN0VGRDdTQ21iWmlLamwzYmVEYnpvRkdFeF9IVG8tcTRyeVFENDN2UUp3anltNG1xcDRRVDRNLWc5NGUyZWg5WmNobTdqSEhr?oc=5",
+          "published": "2026-12-21T18:27:40+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is haze costing Singaporeans more than they think?",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdzlEdUZjeFVTdHltSkhlZXpqZk1BMHRPSS1GQWhxVm1FbzhaLURxV1RjV2s1VFpXb045aDF6NW9BX2dYdEt0NWdNVGRyTWczX1pJZktNbEVNak11ZndWVFlCUnprWVN4U3NXQ1ZmTEJPZE9zMVl3V20zYTJDMFBQSU9qcjRNbG9Ib2w4UUhRb1V3UG1UcUtaNWt3dzdpV0J1T0tpZnNMb2dTcE40d0RLck52c2Rud3VqaDF0Z0k1V1BXb1dBN2lnNjI4RXVyZV9XU3c?oc=5",
+          "published": "2026-12-21T18:20:55+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #TalkBack: I want to prevent haze by buying less palm oil products… but that's everything?",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcHBLbUQxM0NaY1ZyMERMRHdtR0xRcndxX1BYeHFFZ2lzVXotYjhkaDhnVHVvbkl1RkdQSC0tYzFfdUlGNWZuaVZKXy1qZUNEYUx1QWJWUTd6WnNvbXYtbWlNOFlVaGIxelpZUXdIUmE2a0dXOVRGRHJvVWtQRjJCdUFvMUFPdFYySGp0MVhGVHJZQWtwdlp6QjIwNVlpbm0yYXEtcmNfVkdDUWVCUkQ4ZENYSlM2MEtEbThuTF9CSzBFQkhWVTZVVnBWV0RpNEJGNjE4amJCMXZibmJWTC1aVjVUVlF4NFNKOFBmeHVUY2VxZzdEMGoxUzdTLXJlanc?oc=5",
+          "published": "2026-12-21T07:47:04+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #HazeHealth: Getting to the Root of Haze; what is Slash and Burn #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNmoxOWxCNl9NR2dkTTBCYjdSRkRZR2N0TFJZUExHa2lteUYxbGlBcjdRYVNjZkFYLWpfSmNLRnN4bmRHSWppbmdqNzNLaWJNWmNockZHb0d6OFVYaDNnbFEwSGlCbmRwdUp2NDgwRExtZmktTEtOZEs2Qi1CV0ExSExJY3ZhODZLOUs1V21fUndFLWoxdUdwdHVmOW9LdlhTcU9NS0xJSTF4MEJtUkpFVmlJZXV6NjhpWUhKUG1qVWVRX0l4R2o2dWpDY3RIdkphdWNnOXpJTWpER3ZfRVIwODZhdlk?oc=5",
+          "published": "2026-12-21T01:17:44+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVURVeUd6cl9xMVVhU09NNTdZQzJLd1MzeG1FX0JrYW5OaG91X0p2RDczbEIxT1NTNGZicWtZb1lWeU1NSG5rSHBPejhsSWJDQVpRR1R5VWhVRXVVcXdUeHI5NGVaa0F3Y3p2TnA5NzA5VnZSZ29fcnY3SklCbzc5ZDJBX0hUZ1MwT1J6Vm1abFpVVWxUVDg3ckhYMzdyQTZLUDkyMzQ1dEE1eHhpYkZjVm9WaVVXUGpUNmd5NGphTHJMLXpGZFJVNlZMRDkwUjJ0eTVESGl5bm5IcHlhN0JlOWxnVVpkZHN0YkJpNGdZZ3RnSk9YSzFzTUdyQkJXektBNEg0TA?oc=5",
+          "published": "2026-12-20T20:40:48+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -29,51 +71,9 @@
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYlhQakxQaXRqVHhYcVYtMXZ6czBtTjUwRVUxcTlrd0ZmUXZ1c2ZNb2NZRGtGZEt4eFBfS0FyaXVLWTlKempVMFlUQUpWMENYaDdDZTk0d21oMDNJYXpjMWFaTEZ4dExMNkhsLVNCOGN0MVlDdDJLMEU3bmd1RVRaNWNmZWtub0FoME5BdmhhdG9ZT3hNVjVidVZfOUdoWXZkdFY0Nlp2cHYwSHBGcElwblljaUR6TktNZkFfaUFQOE9IemFxajMzcHNSYkZQaHpHaDQtdUpobUxYb09tamFGcg?oc=5",
-          "published": "2026-12-20T07:04:07+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
           "title": "Transboundary haze this year raises questions over how to hold those responsible to account",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRnViT3NENlVGMkNVMlBqZFh0TlBGanJhNkExSjNaWnhSbG1WbnlETUNSY2FFUDVuRmhPX1llWjhvYzBvVy05clE4aE9JYkxqbDZBemZqMmNwVU1Hc2RfVy1YajU0aERRdy1hQ3c2Wmh3d2tsSnVMZmJVYm0tUmczZ1puUFMtUl9JczAtN1Vfa0dkTFlOU29rRS1QMVZhWmNYZFZFdHJLaWd3Q0hoa3Nsdkh2ZnhlU0V5d3FRSlo2bmxUUmZr?oc=5",
           "published": "2026-12-19T15:07:13+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQlhiSHQ3MDVQWnJKWTMxa1FKd2wyelB4dklJQTBndEppMDduUEkwN0FVdkNZWHN5cDJCRUhrMHlkbnN3YVZ0bi1zS0FOb2Y3N2NKZzVXc1ZwSXFjRzJ5bzY4aDlDVjFVUnVOS3pVQUFMTkFkZUlSVjJ2dTVGYUVsUTlXbnpnM3k5eE1SSFdJTTNkZ2pRVjZKWHdialBaTXJEbEp6N01BVDlrY2lDUXc0S1BVYWJIT3owUkJBZnl3REgzMHBGc1dXcm1rekEzQUg4QnJCYlZoczVtelVPZG5hMEdqMW54dHp5VEZiaGt1ckV1M2JkLXgxaV9uYUYtNjk0LXl5SA?oc=5",
-          "published": "2026-12-19T12:37:03+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTVhlNy1QMngzQ3BWUkw1bmN1YmdGeTBZQ1pVUGJRRm5xTndFNTk3T3dsRjNSMmxDQWtFb1JMMERsTi0yTkJvaHl3em5GdmVUaUViV0FxX2lSWkF2cklJaE9zQS1NY0RxRGRMY3c4ZWRnZmdmdHhoQXI5Rnk2MGMxOW9ZZmk4S3NvY0ltbmtrUDVOTHEwZmdYcnFnUm44UEhEcVpUSExwWGNnUTBPdzEwT2xZT0RLMVMwdXVmRjN4b2VFWndzVmUxc0NJb1VRWGJmUmcyOVZJeU1MQnAxYTFN?oc=5",
-          "published": "2026-12-19T07:48:20+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQLVlMTzJHWGZpWWFTMV8xQmxjRVpwM2hOOFlrQnZEUG5MRGVraURVb3ZSRFNkUDRqbEVzLTNVTU1DQkRRS3RYLWFQSWNaQzhjUS1RT3poVXo0b29NVzU2VWxCX3ZadE9tYTFaUFRsSTZwVFZkcmNwbjNxVkhic3hfcEdHRm9pOF95SU9RMFV2NDFtd21PcjV2UTdCVDBhVGRGRi05eE5WOVVBUzdqbHFMYzY1dGVIUDdyZDdCcXNab1hRanhYeGgzODR0bWJYSExITFUzVm12ZmkxTm5icWRLbUJEZG9NU3dPdVI0RXVMa1h1T05adVNhcFc2RVliWTA?oc=5",
-          "published": "2026-12-18T20:09:01+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore haze: Why are people still going outdoors despite poor air quality?",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcHhZUUVqWnZBWUFOU0hsTTRoVE9iOWtpQmdXZTlpajhWbVFrVG5Qa1M5V0d0TlVxaEF0NzUxaHc2bmV1Uy1LZEpYZEE0UG4ydlhmUDhmalNISjlSWlh0dGdsSW5WMzJOaXhtVGNreHZvUmlhdnJ6ZnRRdmhxNjVxaW5FbWhJZVl5c1R1NWtxQjd4RmR5M0lyU1d6Vk9pX21LNFl5cHZIZ3prNlBIVDdPWE5Kc282TG9JcV90MkZJY3lkWlFVaVdvZ3pZd2p0M01KQ3V3d3ZMOEMzTVJ6OWJlcDFhSm1rUVZ5SnZzLXVFVUdVT1hVSjJiVS1ZN2JmTFE?oc=5",
-          "published": "2026-12-18T16:54:41+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore haze: What PSI and PM2.5 readings really mean for your health",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTjREY0dxbnV5Z19qRFZHVTNBWGhsLVBSTmw1YzJUS05fWUVwVlZiLUVGYks2emlCa0ZzSlJYakw5czZ6aTNWVVNZSkE2SU1vOVVYMjcwTnJvaTJoVWJOVlRfejluZDltSnAyZDItSjl2dUYxRzd6Q0ItaVlsUkxZVTRHS3NjT3d0WkxvRXJnZkRlYzhHc2dPUWpCUW5tdFk5N3FlQmwtWU82WVAwVkdiVkU2LTQtUHhsXzVuM21oWjRRRkFaSFFsM1FoYU9CMnBId2VvXzJSY3oxRjdxQ3Vfb0dkY1k1NndCRG90QndsMGV1Zw?oc=5",
-          "published": "2026-12-18T04:08:17+00:00",
           "source": "CNA",
           "via": "Google News"
         }
@@ -81,16 +81,9 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-21T12:38:35.581477+00:00",
+      "fetchedAt": "2026-12-22T05:44:08.675051+00:00",
       "available": true,
       "items": [
-        {
-          "title": "NEA issues notices to 3 more companies in Indonesia over fires contributing to haze",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QRTlXdFpnNjFCWFpNaFJ6WEdwMXJ3SEdTY05mdF9HS0d2SEdhcXdZYXkycTBaQ1JGQm56a05KVlRRaXZTR1BGYmZ2cHdGOFZZYmZlOFhxNURUNC1rNWc?oc=5",
-          "published": "2026-12-18T10:22:42+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
         {
           "title": "Stronger haze law will tackle Singapore’s 2 main challenges for enforcement",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oMnlmMHlERHVfMDZxV084aEhMTS1QRTdacHk3cERmemNhTnBJalRBZm50S1ZUZDRfNXRBeFcwTzhNRFZmcFhxSXRVdkpNUkQwbUhXVzg1cXZvbTR3aEE?oc=5",
