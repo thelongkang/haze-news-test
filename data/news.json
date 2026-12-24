@@ -1,23 +1,30 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T05:03:20.070490+00:00",
+  "checkedAt": "2026-12-24T13:20:08.919858+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-24T05:03:20.070490+00:00",
+      "fetchedAt": "2026-12-24T13:20:08.919858+00:00",
       "available": true,
       "items": [
         {
-          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU2Z6bzI3eHNxSmw0RFRUTlpYNWNmckFvcTJTR0lGbXRTTWd6NXRnQWlLV1ZJc2ZSVTBqOGY5UVFUTGt3TnpCQWZpNmM3c0lhcmhGZXgybEJ6TVVHMDZaMkdLNDRGOUJCLW9ZOVFfRnIyWThvUGV0UVpickF2SmJFTFhWV2ZlVGpyYnRFazBpemtScS1USzJ5bU1JVkV0bVlOMmYzWUhsbkpjclJEc3NLZVdOaHZRLWZYNm1naWhKMGh3dEdQTlJwdVRabU9vdWVmVW9tWU9vcTJFakl2aDlDU0VaTGpDMlZOTVhDdGpyZEN6WDJaelpDQUFIT0w0ektWeVcyLQ?oc=5",
-          "published": "2026-12-23T18:22:18+00:00",
+          "title": "CNA938 Rewind - Singapore haze: What PSI and PM2.5 readings really mean for your health",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUVqRVdkdXhnY1hEVllwZFZ5d1FBTmEwX2R6SnA2Z2pzM1VqRW4zMlVHcEpZUk1ndVNrWHJYZ1dJRXBaUVljSlV5Z1VZdlI0TUJOUjlYYU00TmRFeXlkeDZGeVNUQ2ZjaDc1SmprSEszUlk2REs5WUdtclhjT2R6UlZyY2lEdDhUalVCYjh1c3REbklVY2RkN0pSc2hYSzR1RVZfVXlxanJBa2REWXBFMXZlajNTUTZoMDVFd3B3ODd0cUFqV0cxWllnRU5tOF9DZFFid1UwZFg0Q3BsZXJOOWpwSWczUjFOeW15ZXQ0MzhuQQ?oc=5",
+          "published": "2026-12-24T06:52:33+00:00",
           "source": "CNA",
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - #HazeHealth: Could air quality in your underground malls and connectors be worse? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbU1CNGtEVk94QXJOa09BSk8xZVZLRm50Ujd6M3UzX2Q3b01USlZZb0I2aHQwaWNEZVhYclFDZlRkUGJKMGkyUTRuY3B0cmQ4LW5fTVpheFRBWVpuU2VYNnJkT1NRdUFwdmdZbk9kalZlamVnVHhkdXJVMUJBNkhmUTA5Yk9xb0VOT1I3NG5xN2sxVHBCS0hiRjZqdTFBUzBNOU96Mm1qZHBqWk5TcEw2NEFhV29zd2J3SEtFTjRXYlRKclNsSFdaVnlvdG5nVE91dEpYNllzenJRXy1heE5hUWJoektUVHE5TW03aV9IV01QdndwYkV5UWJQU3k1em1iaFBlZWZyc2VGcU9FcFE?oc=5",
-          "published": "2026-12-23T17:10:51+00:00",
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVlRwVjkwYTR0UkxjOVJ3cnZNN1lFeTVCZ0tXeXVkM2NvbkVYbGM4UWZCQy1ibmtTVFVIeFEwY2ExZTNHbXhtdGMwN2ticzhzZVhaSDNjbTdYN05UWFpueUk2QmNDd2N1cWNmSUJaMVRSVlJSRlhIcVg5bTFJcU5rTlhmaTNMajVrOEtIMEFQVHB0WVE0dlVvQ2czR3gwd1NBd0VlX2pKb2xhXzdVUjJ0ejQxcWRrNl9VWWhiVGlWZUVsOHZlOFFHVS1rZVZGdjJ4djZWLV9DMTBpVjMySDhxVndKZllScjEwOHdqdmR6YWxrQWtXay1BM3ZQdElvbWV2LUE?oc=5",
+          "published": "2026-12-23T21:12:56+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU2Z6bzI3eHNxSmw0RFRUTlpYNWNmckFvcTJTR0lGbXRTTWd6NXRnQWlLV1ZJc2ZSVTBqOGY5UVFUTGt3TnpCQWZpNmM3c0lhcmhGZXgybEJ6TVVHMDZaMkdLNDRGOUJCLW9ZOVFfRnIyWThvUGV0UVpickF2SmJFTFhWV2ZlVGpyYnRFazBpemtScS1USzJ5bU1JVkV0bVlOMmYzWUhsbkpjclJEc3NLZVdOaHZRLWZYNm1naWhKMGh3dEdQTlJwdVRabU9vdWVmVW9tWU9vcTJFakl2aDlDU0VaTGpDMlZOTVhDdGpyZEN6WDJaelpDQUFIT0w0ektWeVcyLQ?oc=5",
+          "published": "2026-12-23T18:22:18+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -36,6 +43,13 @@
           "via": "Google News"
         },
         {
+          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORXJOeFN1VDNYU2pKUE5GWUNMUFpIZUg5WGY5N0wyUTFpVjVTRlZNdjJuVkc0UkJEUm1tUkV4VVF4MFlZYTAwWk5LMC1MWnhVd2hqemdJcGctV181OHlqQ3dBYTVnMU9lX2NzWjlYZ1d6VHhsbXVfSjgtVGh4ZUs2NUc3MzJQTC1wa2wwczBYMGRlNHZCNkJfMlBPU2hVQk01c1VrbHFKNFo0MGhuaTcwdE1ibUxVenc2Y0pBeHU0V2xTTEtidWRnVms0MXZ1UlpkR09sN0x1bUhrVGxaelQxdnBoLUNPQWJxVVA1RTVHZUM5ZmRSS0I0VzVHRkVETHd2ZWc?oc=5",
+          "published": "2026-12-23T12:15:57+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
           "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRjdzcmFTQ19feHpSNnF4MzRlYlljN1FQdEV6N2VBaWFGNXJSeUNBTkc3U293ZmxkZHU0b0dTTDFPbDQ3SlVMNHRMN3BpNlJzWWlMT1pNZTNIMlZTQk91LUJSWlpQaE5FcVk4Z1pOdTQ0YTVwZ0xpaThUU05LQUZGZVBaOVl3dUtNNEdqNExtdUVEdUhORVdyVTFuQXZLRjY4ZWN5c2ttU2NmTzZYbHJERzV0ZXR1alY5LWRlV3B2T0JfM0Mzb2RZeEVyQnhzMzdlUVhLMW9XZXZZVllwLUxvX0N0VU5OYUZQWmRlMW1yS0xHaHV3RW5faEFTcDgtbWVu?oc=5",
           "published": "2026-12-23T12:05:48+00:00",
@@ -46,13 +60,6 @@
           "title": "CNA938 Rewind - Did we just go from haze to flash floods? #SGToday",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWwyczVWeUNaamFxSTB3UkMzUl8yaG83SlN3WXJ6dU5sN3pUaGFEZEx1V1ZfVG4yQ09pM1NYU2hGVFU0MXVQcTQtdDE0dmhWSVR4eTU1NHJUdW9SUzh3c3NGbXdnV05CUFJJdWVrWEFSMUx6NGdFYUJSVGZzQ2pEUXN5eXRub1VRY0tpMllZZVA5NDNYYXhyMzJRc004MTIzcWZVVmdYazVFX282SHc?oc=5",
           "published": "2026-12-23T09:55:41+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTnQtY0p4MDF3aDZWVzRqSGQtWUNWY0N5YW1obTg3TUI1Zy1HX0E3elZIR1puYlVObXllVWhCRkZ6U2Y2aXNGdC1SY3E5WnN0bld0amZXSm16TGI0OXdvdk1WdDlxS0liTW9YZ3ZMUTFnV0ZaM19vemhrbjFGQlFUbm5BWUpieUMtbmo2bms0WWVIVWdNX25JMkxQTGItbmJTV1llSXRxVThtYmhkTTdqbklhcldFeXY4XzU1SGtOWjkzM1A3djdXVER5Y0VRZ2VELTlEYnFXY3BrUlUzZGJsVWJXVXhWU0lBeEF3dTZWekZwVFMyODRuVzVTTjloZWs0NXc?oc=5",
-          "published": "2026-12-23T07:17:00+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -69,19 +76,12 @@
           "published": "2026-12-23T03:40:05+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaTBWajNJOWZrNFJ6b1Ewc29LX216a2NtU0g1VXhqS2Fub0tSNFdBSzducTdNTXRTTFFwYW1qMzE5cGV4WHo4ZHZoQkNPNjk0LTdJdkNUaDdXVW9JT2xFTUF1VXRycGhtbWJVVGt6cE11T3VZcURTWnZMbXdEMDlXOUdUTHJPaER2aXN4LS1YWUFWcHBmb0JZekxXSnhLUGhhTWFSV2JTTllLUXFtT1gxRjRJYTdUcFRYRWVOOHF4WmNpNEVER2ZpamNabFNiMDdPbmcybzI0cFIya0lneHJfSHdPVDNfU3owOF9od0RJbEdVajVJUHJLdXZQd0lPeElRaEE?oc=5",
-          "published": "2026-12-23T00:11:52+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-24T05:03:20.070490+00:00",
+      "fetchedAt": "2026-12-24T13:20:08.919858+00:00",
       "available": true,
       "items": [
         {
