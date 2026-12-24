@@ -1,23 +1,51 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T12:05:47.843602+00:00",
+  "checkedAt": "2026-12-24T05:03:20.070490+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-23T12:05:47.843602+00:00",
+      "fetchedAt": "2026-12-24T05:03:20.070490+00:00",
       "available": true,
       "items": [
         {
-          "title": "CNA938 Rewind - Did we just go from haze to flash floods? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWwyczVWeUNaamFxSTB3UkMzUl8yaG83SlN3WXJ6dU5sN3pUaGFEZEx1V1ZfVG4yQ09pM1NYU2hGVFU0MXVQcTQtdDE0dmhWSVR4eTU1NHJUdW9SUzh3c3NGbXdnV05CUFJJdWVrWEFSMUx6NGdFYUJSVGZzQ2pEUXN5eXRub1VRY0tpMllZZVA5NDNYYXhyMzJRc004MTIzcWZVVmdYazVFX282SHc?oc=5",
-          "published": "2026-12-23T09:55:41+00:00",
+          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU2Z6bzI3eHNxSmw0RFRUTlpYNWNmckFvcTJTR0lGbXRTTWd6NXRnQWlLV1ZJc2ZSVTBqOGY5UVFUTGt3TnpCQWZpNmM3c0lhcmhGZXgybEJ6TVVHMDZaMkdLNDRGOUJCLW9ZOVFfRnIyWThvUGV0UVpickF2SmJFTFhWV2ZlVGpyYnRFazBpemtScS1USzJ5bU1JVkV0bVlOMmYzWUhsbkpjclJEc3NLZVdOaHZRLWZYNm1naWhKMGh3dEdQTlJwdVRabU9vdWVmVW9tWU9vcTJFakl2aDlDU0VaTGpDMlZOTVhDdGpyZEN6WDJaelpDQUFIT0w0ektWeVcyLQ?oc=5",
+          "published": "2026-12-23T18:22:18+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #HazeHealth: Could air quality in your underground malls and connectors be worse? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbU1CNGtEVk94QXJOa09BSk8xZVZLRm50Ujd6M3UzX2Q3b01USlZZb0I2aHQwaWNEZVhYclFDZlRkUGJKMGkyUTRuY3B0cmQ4LW5fTVpheFRBWVpuU2VYNnJkT1NRdUFwdmdZbk9kalZlamVnVHhkdXJVMUJBNkhmUTA5Yk9xb0VOT1I3NG5xN2sxVHBCS0hiRjZqdTFBUzBNOU96Mm1qZHBqWk5TcEw2NEFhV29zd2J3SEtFTjRXYlRKclNsSFdaVnlvdG5nVE91dEpYNllzenJRXy1heE5hUWJoektUVHE5TW03aV9IV01QdndwYkV5UWJQU3k1em1iaFBlZWZyc2VGcU9FcFE?oc=5",
+          "published": "2026-12-23T17:10:51+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is it haze? This nightly burning smell is more likely linked to peatland fires from the North #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzdWbGVnU3pYRzNvdk1fSHVnN0t2SE5tdTRIZnZ5c29TMTdGZkR6dVdKeHI1Z3JUWDBJNUhnT0M3Nm00THR1c3lIb01tN1ZOOWx4dF9NS2JIclFfT1hST0h2YXBVczJ1TTl0NkNjbW5MZUtOMG1HdnVaNFZQdkRkVFg2SElSVVBodVVwS0JidEJ0b29ldWZfaEVwYTI3OFIySzIyZnhTZXZwa053QlNJbFVtZ0owSXlzVTlxN2NaRmdWWHNKdmhGR0pJLTBEQ1MwTnBTdGFvcHVEZmVDNENCYUlKSzZRRjBYR1FFZmZyaEhUcjFsZGNOUE9xaGdnX3hiRElJ?oc=5",
+          "published": "2026-12-23T16:51:23+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Explainer: How the Transboundary Haze Pollution Act works #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHJ6YUgzcld4WGtkV1E0Y2Fqcmg1b3c3VUdFS3ZkLTJybmFtSXp6Z2ZyUzlHYVMwZGQ0RG1LU0M2YlEtNHg3aXNnaDJuQk1la2JnOTl6MDBVM1M0b1BjNHN6NlhSY1d1Q2ZwV3BtTmRPN2JCdmJaamZHU24ydXNWSDhsTzF3Zl9zTjlPVFVfM05jLVUtcHF2clN4c0otWUxfeWpGUXRUNnVGVTRlTGFEbDR2MExFdUdVRDhKU1hsRy0zMkE4N2ZiYWtseGNlUjBHTEQtSjliZ3lXNy1xeDZHRmd5Q19TZUNUUXc?oc=5",
+          "published": "2026-12-23T16:45:17+00:00",
           "source": "CNA",
           "via": "Google News"
         },
         {
           "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNajZQd2xRLWVMeGg2VXhhZGdaenNLYnMydUV2NzRmN2F0MGpmSk1TX3NkV3RFQkpXV21wX0p5QzJtVFdVeUI4ZEM1MHY4SWlsdnZSTjE1ZUc1T1lGOFJaYUdIbTltSDlfWFF6MEU5YXl5OFhKMGFxVVNLZHYycnNMVGszdWJaT3gwOUxmZ050Qy00RjZPQU9zQ1k0X2VZVDAySE8xYUNRbGFZUVI0QWtlWTFScDRqVXBJekNNc3BKcGd5bWxIWTk5Z2FaeXVpR0RtTU1pOFpOY0o4M3hDX2xwZkZ6UUgtVDRlbGhuRmFsd0Y0SDFZTVdHangwWFFQMGM?oc=5",
-          "published": "2026-12-23T07:27:38+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRjdzcmFTQ19feHpSNnF4MzRlYlljN1FQdEV6N2VBaWFGNXJSeUNBTkc3U293ZmxkZHU0b0dTTDFPbDQ3SlVMNHRMN3BpNlJzWWlMT1pNZTNIMlZTQk91LUJSWlpQaE5FcVk4Z1pOdTQ0YTVwZ0xpaThUU05LQUZGZVBaOVl3dUtNNEdqNExtdUVEdUhORVdyVTFuQXZLRjY4ZWN5c2ttU2NmTzZYbHJERzV0ZXR1alY5LWRlV3B2T0JfM0Mzb2RZeEVyQnhzMzdlUVhLMW9XZXZZVllwLUxvX0N0VU5OYUZQWmRlMW1yS0xHaHV3RW5faEFTcDgtbWVu?oc=5",
+          "published": "2026-12-23T12:05:48+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Did we just go from haze to flash floods? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWwyczVWeUNaamFxSTB3UkMzUl8yaG83SlN3WXJ6dU5sN3pUaGFEZEx1V1ZfVG4yQ09pM1NYU2hGVFU0MXVQcTQtdDE0dmhWSVR4eTU1NHJUdW9SUzh3c3NGbXdnV05CUFJJdWVrWEFSMUx6NGdFYUJSVGZzQ2pEUXN5eXRub1VRY0tpMllZZVA5NDNYYXhyMzJRc004MTIzcWZVVmdYazVFX282SHc?oc=5",
+          "published": "2026-12-23T09:55:41+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -48,40 +76,12 @@
           "published": "2026-12-23T00:11:52+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - A different kind of haze? Closer hotspots & favourable winds",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOUU3UnpjSXJDX0tzSXQ0RWR2QXdncGtlbVgtcW9KbGRySDU2LWtqNzQ1Q0gxV1FzbFRXTHFQeW52ZTFoTm0xb0lZeHRic1Via0F4SW82UVhSVkJBVU10RTN0c3pWSDJ6VVlaNlJMWmdfaUJHZEFoVThyWkg3cTV1d2xIczYtWEozYU5YU1REZWxNTDNuOTE5YVJhVHpFeUU2eHBmTDZGX005Q0ltcEdPWXNqVGxRUm1PM3VyOTJtU0ZoUkJqTG1uZ0ZlWTlvcHowQjJUdHcxS1pUb1ZRYkhBOEpn?oc=5",
-          "published": "2026-12-22T15:38:13+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: I want to prevent haze by buying less palm oil products… but that's everything?",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYzFzX0l2aUQ5V1hKcEQ4WDdDemhnd2t3dThtMUE0elQ5OUc3UXhhM28yR3V3a3U4cUJEWC1UYU9WeGV1RWVVT0phY0tRd2FOR0JFQWdiM3IwM21RY19JUnJJa3V2d2Yxbkl1LVJZaDJyQkUtckdvYWI0OGcwOHdRWGFSaVB6Y3BEWlVLclRPOF92NG1tc28tbmlJODlUNWJ5cVczaHRvRWZZd3pSczJpU1VJOVlfZWl1NE14RVZJVHVncHJsb1MxRUdEVTVzbkJmeUxUWlZaOU9qOUU5dURyTnQwYWd5U1FncTFBZEU2SndKd0FFSzhKSm1UWC1VUjA?oc=5",
-          "published": "2026-12-22T11:12:31+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #HazeHealth: How could the haze worsen or improve? What are the signs to look out for? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN1ZtN3M4dmlTYV9NQ0hUelNwalRVT0VBRWQ4M3J0ODVsY05EYV9UNFNSN25oQnRYSjBLeEdpYnkxQnAzQUR6a3ZIakpvZnhJdE1HM1ZZOHVJUXdqNGxiYzQ5al9JRUFPel9qbDhGanRwYU5mY21URm1QNHFTZEQ1SWJBX0hUa3l3ZGM5V2pvQ21ZV1BlS0RXTkVOZmtxbkl3OUhmRnhXMmZxSlBtcmF6ZjBkM2dUdTloaHJqUzh2OWREQWc3QW8xZXVIY2d0TGxobEpDeEFmcmp1SlFaM0RfYmYxM0dlQkt0dzNnY2tDSDdfVkZxRllfLU53dHBZYjQ?oc=5",
-          "published": "2026-12-22T10:20:07+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Cloud seeding to reduce haze: How it works, effectiveness and risks",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSzRSYWNJYTNzZVlUZzNXUUxXdjBSNVpnQURDX3pxNXhvMXNVY1FIQVc5RVRpdDN2cDFoV1VxTkkzczZoaXFnZkpBR3RlOFJKbGZrQlBlS1ZUR2d2ZU5MNXlkS2xvc3FERkRzRjdybnZZZjctOUpOa2U4NGdzNHpvNHFhSFFTUlYzTmQtZmFzd0hYQlEyVWRWR1FraXhTankzc1c5U29nc1NYUlFrNTVXRV96OUx6dEhQaDQ4Z3F6QjdIc0kwUlcxSDNEbw?oc=5",
-          "published": "2026-12-22T09:00:33+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-23T12:05:47.843602+00:00",
+      "fetchedAt": "2026-12-24T05:03:20.070490+00:00",
       "available": true,
       "items": [
         {
