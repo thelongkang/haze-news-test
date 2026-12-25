@@ -1,12 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T13:20:08.919858+00:00",
+  "checkedAt": "2026-12-25T04:51:40.012219+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-24T13:20:08.919858+00:00",
+      "fetchedAt": "2026-12-25T04:51:40.012219+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWDNuVnFMRUcxOUx2UzNlcy0ydF85WVlkRjFBc2RsSzd1STlDRTEzbVFoQ09VdXpBYlBzZnNjeFQ2b1JsbzN2b0RuUlJBeXBBV0MxaGdfb01OODExSFQzMFdIenRya2dLMkxGRW5IYVQzNjdJWVh3UWdRV0NnYXNlLXlGdlUwZE9nSWE4TWdHQmZhX3VSLVhPOE1LeXIwYlN0bVYwV1ZnSWI3MVVHbDR5eUl0bVlZOW1LUVdFWFhsQUI3dGdTR3E0QjdIV25RQUx1S3BwQ19DMERiSDByd05uQzFOUmx5Z3o1MU40UF82OUdOTE9XOUpVUzBOMHhUR3RKQnc?oc=5",
+          "published": "2026-12-24T18:53:19+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSFJ2V3lXREY5NEhPbi1aQTJyV2NHaWgzQlVXRlphelc1c1JoZ0hXdVUwWkpJbWdFRUxlTG80Tjg3Y3c3WU5BREFzNzE2Y0pTbWd5UjN5T1RHZ2M1YkhnS29sMDF0TlRVdTR4Q0hvcjlraEhSb3ZpcVY1YTB3ZXgxeE8wcXBZN1F5THE4ZndkQUVBNmZVVTJscklqaXJZRVVoMnFzWGJydUxPUGc5WXRQd2kwZC1GLTMxa3RqYk1fVjFET0lFeFlpc1F1MlBfRUFhR21mTzg5aXZXdG1UVWRsVzA0OVBWeTk1WWw5NHpGOW5zbGJyTjlfM1FPUkt6LXczT2c?oc=5",
+          "published": "2026-12-24T08:48:06+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is it haze? This nightly burning smell is more likely linked to peatland fires from the North #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLXd3U0FRZnN5cXJ0T2t2M1lJNGRYY1FuVUhRY3FicEdoYjZMWnNERTBhRE42TmJDbUE0VW10bVo1WmRKWWFkRVVnSENIbUpyOFhTYmZUMjluU09fX0dydWt2NVA4UE5YbmJNNndtNUFaVTRwaTE1YzhRVXhnNlNPN2YtUkpTUWl0amJ6WDd4aFlGVk5zUXJUVXZpTzNPVXM3QVp3eVJfbTlHU1MwR1EzVE9DYjJzNnR1QVBVTWhfUC0xREtBbUJra2g2b0ZjR0tCQTlBQjVKYnZZWEJzSEZjYTFzU0xhX2JIZmNsSUlDSXBTNWdSTzQtaURCZV9lVW93U1ZV?oc=5",
+          "published": "2026-12-24T08:06:14+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - Singapore haze: What PSI and PM2.5 readings really mean for your health",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUVqRVdkdXhnY1hEVllwZFZ5d1FBTmEwX2R6SnA2Z2pzM1VqRW4zMlVHcEpZUk1ndVNrWHJYZ1dJRXBaUVljSlV5Z1VZdlI0TUJOUjlYYU00TmRFeXlkeDZGeVNUQ2ZjaDc1SmprSEszUlk2REs5WUdtclhjT2R6UlZyY2lEdDhUalVCYjh1c3REbklVY2RkN0pSc2hYSzR1RVZfVXlxanJBa2REWXBFMXZlajNTUTZoMDVFd3B3ODd0cUFqV0cxWllnRU5tOF9DZFFid1UwZFg0Q3BsZXJOOWpwSWczUjFOeW15ZXQ0MzhuQQ?oc=5",
@@ -29,9 +50,9 @@
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - Is it haze? This nightly burning smell is more likely linked to peatland fires from the North #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzdWbGVnU3pYRzNvdk1fSHVnN0t2SE5tdTRIZnZ5c29TMTdGZkR6dVdKeHI1Z3JUWDBJNUhnT0M3Nm00THR1c3lIb01tN1ZOOWx4dF9NS2JIclFfT1hST0h2YXBVczJ1TTl0NkNjbW5MZUtOMG1HdnVaNFZQdkRkVFg2SElSVVBodVVwS0JidEJ0b29ldWZfaEVwYTI3OFIySzIyZnhTZXZwa053QlNJbFVtZ0owSXlzVTlxN2NaRmdWWHNKdmhGR0pJLTBEQ1MwTnBTdGFvcHVEZmVDNENCYUlKSzZRRjBYR1FFZmZyaEhUcjFsZGNOUE9xaGdnX3hiRElJ?oc=5",
-          "published": "2026-12-23T16:51:23+00:00",
+          "title": "CNA938 Rewind - #HazeHealth: Could air quality in your underground malls and connectors be worse? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbU1CNGtEVk94QXJOa09BSk8xZVZLRm50Ujd6M3UzX2Q3b01USlZZb0I2aHQwaWNEZVhYclFDZlRkUGJKMGkyUTRuY3B0cmQ4LW5fTVpheFRBWVpuU2VYNnJkT1NRdUFwdmdZbk9kalZlamVnVHhkdXJVMUJBNkhmUTA5Yk9xb0VOT1I3NG5xN2sxVHBCS0hiRjZqdTFBUzBNOU96Mm1qZHBqWk5TcEw2NEFhV29zd2J3SEtFTjRXYlRKclNsSFdaVnlvdG5nVE91dEpYNllzenJRXy1heE5hUWJoektUVHE5TW03aV9IV01QdndwYkV5UWJQU3k1em1iaFBlZWZyc2VGcU9FcFE?oc=5",
+          "published": "2026-12-23T17:10:51+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -39,13 +60,6 @@
           "title": "CNA938 Rewind - Explainer: How the Transboundary Haze Pollution Act works #SGToday",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHJ6YUgzcld4WGtkV1E0Y2Fqcmg1b3c3VUdFS3ZkLTJybmFtSXp6Z2ZyUzlHYVMwZGQ0RG1LU0M2YlEtNHg3aXNnaDJuQk1la2JnOTl6MDBVM1M0b1BjNHN6NlhSY1d1Q2ZwV3BtTmRPN2JCdmJaamZHU24ydXNWSDhsTzF3Zl9zTjlPVFVfM05jLVUtcHF2clN4c0otWUxfeWpGUXRUNnVGVTRlTGFEbDR2MExFdUdVRDhKU1hsRy0zMkE4N2ZiYWtseGNlUjBHTEQtSjliZ3lXNy1xeDZHRmd5Q19TZUNUUXc?oc=5",
           "published": "2026-12-23T16:45:17+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORXJOeFN1VDNYU2pKUE5GWUNMUFpIZUg5WGY5N0wyUTFpVjVTRlZNdjJuVkc0UkJEUm1tUkV4VVF4MFlZYTAwWk5LMC1MWnhVd2hqemdJcGctV181OHlqQ3dBYTVnMU9lX2NzWjlYZ1d6VHhsbXVfSjgtVGh4ZUs2NUc3MzJQTC1wa2wwczBYMGRlNHZCNkJfMlBPU2hVQk01c1VrbHFKNFo0MGhuaTcwdE1ibUxVenc2Y0pBeHU0V2xTTEtidWRnVms0MXZ1UlpkR09sN0x1bUhrVGxaelQxdnBoLUNPQWJxVVA1RTVHZUM5ZmRSS0I0VzVHRkVETHd2ZWc?oc=5",
-          "published": "2026-12-23T12:15:57+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -62,28 +76,21 @@
           "published": "2026-12-23T09:55:41+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: F1 report card; did you even notice the haze amidst the excitement?",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWnVac3N5RDFkN2VkVXp2TXRITGlKbW5qT2VMRk80ZjIwNlNHSTlTVnowSUlyRm02LW4xNzA0VlNycmtmd0Vkc1NXWWxMeW1qeVRGYWQ4WHFVNEc0SUlhdUNhYi0ydHFpekFjQWJnR3hKcGt5RVZLLVo0aVlYZHhWQTBDZG5NdWlGWTc5b3ZJeXRPMzNudnc5UGZQUVBwOHN0Q0EzSVlQQjlyZmh6UHk0c2I1bUtCQ3RqbFFpem1SckhCaHlmVFI3V2VTLXlZcmlRQ2R5V0VHa2JpQ1lPQ2RNbThhazFSUzB4M1pnclBBZXBtQQ?oc=5",
-          "published": "2026-12-23T07:15:36+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - The Wellness Hour - Haze and the heart: What heart patients need to know",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZk5HbUJ1RHRGR2xpcTRuOWRocDZ2ZEVsYzlPdFhjdGdoYWlxSUhxdUZBWVVEQ3ZNNkhMWU5XbzR1VTF2LXZKMnlndF9ydEQ1UDVNbXdNQ0lXbUczOWxxQTFCVFkta3VmeEFKN0Y2VnBsYVNVYVF2cnVKSmhlSGFrdTFUZ2xEUmtXajhRQ3haYThXMFRoT01lOU9td2ZzTlpXeGMybzlKenhnT1YtV0UyX05EdEdJVjBzSGVRZzMzNzdJZ092Mm5abTNrbEc5RnZVMlE3RXk3Y1lYd0d1X05lNjMydVB2QlZ4SkE?oc=5",
-          "published": "2026-12-23T03:40:05+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-24T13:20:08.919858+00:00",
+      "fetchedAt": "2026-12-25T04:51:40.012219+00:00",
       "available": true,
       "items": [
+        {
+          "title": "Transboundary Haze Pollution Act: Can it stop the haze?",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRDdIeDNjenV4cmYyTnJGVEt3ckg5SktYTXZkMWEzSjRzTlM5OGZmODh5bzZpc2E1YkNERHRXb2hua2FUZlZMN2plMHZJMlBfd3BWZS1vQUpXTG1SOVE?oc=5",
+          "published": "2026-12-25T01:42:39+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
         {
           "title": "After changes to haze law, S’pore’s probe into firms will be keenly watched",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkRZU1F5eE5TUG1DSzc4MkM5ZTdSRWxVelBRUzROTThrZUwxUUw1RmhPcVBEZmxBQl9pWnh3cjdsYWE2SnFCM2lfamVFY2hhdjY5VllSQzdSMnJhSkdGYWRObUpOM3l6OFh0eXNNeVN0bUF5d1A5LUNuLUhpSjJoT29CUTJibHdvOGhLd1Bic0Z4WnNFY2dXVmhEeVZ0VkJqZHliUHJpX2JnQkVKclVQNElMNERwNk1IcnRzYkl6b0o?oc=5",
