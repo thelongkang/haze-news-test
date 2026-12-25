@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T04:51:40.012219+00:00",
+  "checkedAt": "2026-12-25T11:57:34.810048+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-25T04:51:40.012219+00:00",
+      "fetchedAt": "2026-12-25T11:57:34.810048+00:00",
       "available": true,
       "items": [
         {
@@ -81,16 +81,9 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-25T04:51:40.012219+00:00",
+      "fetchedAt": "2026-12-25T11:57:34.810048+00:00",
       "available": true,
       "items": [
-        {
-          "title": "Transboundary Haze Pollution Act: Can it stop the haze?",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRDdIeDNjenV4cmYyTnJGVEt3ckg5SktYTXZkMWEzSjRzTlM5OGZmODh5bzZpc2E1YkNERHRXb2hua2FUZlZMN2plMHZJMlBfd3BWZS1vQUpXTG1SOVE?oc=5",
-          "published": "2026-12-25T01:42:39+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
         {
           "title": "After changes to haze law, S’pore’s probe into firms will be keenly watched",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkRZU1F5eE5TUG1DSzc4MkM5ZTdSRWxVelBRUzROTThrZUwxUUw1RmhPcVBEZmxBQl9pWnh3cjdsYWE2SnFCM2lfamVFY2hhdjY5VllSQzdSMnJhSkdGYWRObUpOM3l6OFh0eXNNeVN0bUF5d1A5LUNuLUhpSjJoT29CUTJibHdvOGhLd1Bic0Z4WnNFY2dXVmhEeVZ0VkJqZHliUHJpX2JnQkVKclVQNElMNERwNk1IcnRzYkl6b0o?oc=5",
