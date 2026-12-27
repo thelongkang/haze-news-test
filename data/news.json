@@ -1,16 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T11:27:43.483439+00:00",
+  "checkedAt": "2026-12-27T04:35:58.153669+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-26T11:27:43.483439+00:00",
+      "fetchedAt": "2026-12-27T04:35:58.153669+00:00",
       "available": true,
       "items": [
         {
+          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbnZVMnc0UlpnTVpaa3J4NFBrSERBZDFPNXVRbmw5Rmw1RXFPTDhWaUlvVUpLXzBPdU45VUo2d3A0dE9XcFRrTm44UTByeWdFb0RBMmk2RjNpakJ6SVA3OHZ3U2hSSGNkNU5wTnV1YU1RRWh5dGZPc2xiOW9YRld0RU1fQnpaS3BfOWpONmpOc0FGblZVN09kZEkwaFVDYXNYcXo4dXZFRzBwOU12bXFjVHZvd2VWdHJxMUR2eFZaZjllaFdkU0xIMU1SWVZQY29qNDUxUGh6SGU4LVp0Tk5CejlfaVhzQTdNNURoNlVmUVo5SGVEOWVnenhQQzhrUEJEOHktUA?oc=5",
+          "published": "2026-12-26T06:49:46+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
           "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaXgtbzhCZkx0eFpNa2gxTXNRdkpfWnhta3ZVMmZ1OE5WUkFFTUFfakhVRC1jcjJoWUI2bGlyeGlFT01BZFVVZVpSbXdvM1dIQnZXc2dkQUV4V21EUk83ejdYRk1GWS1jejlUbnJvV1hkeTVxSWg5LUVuUTJiVG9IUVNxZUh2VTM0YWlkaVNaMkNSNUw5UUF1SmtLRlZtOWJQMkoweV95ejJDcy1Hc1BOeWJkSnQxazByQ2kyVHEtOGFRR3hvS2EyTElJcVl6NnNWamdqZ0JsZWpnWVptcWxNekxn?oc=5",
-          "published": "2026-12-26T07:54:14+00:00",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNlpQNEZFMkVaQU1xOF92WVoxanJudkdXZmo0d2VRckJ4YUhQbUtjTThHZHU5a3U4ZHk4N1E5YzUyRnV6eU9BQVEwQUp5STFWOTBENi1jWjJVVWR5bEZqa2RQSUZjUnQyQnZ2UFYwaXBLMmMwMnhwQk1OaXJENUxEUWhJRE9kZHduYnBJUy1XWWVQdFVKNkRwN1pVLWdXeTR6RzRSRV9FT0RRZkxnUjA4dGFiLVdtNDN2dXBsckJFQVU1eTRMTk5kWV9GekxkZWtHZGxlVkw0Uk9PakNENDAwQQ?oc=5",
+          "published": "2026-12-25T23:17:49+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -29,23 +36,16 @@
           "via": "Google News"
         },
         {
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPd18yS2wwWHpkamwxZEhjSkNMeUVCRVJSNGNNVVpDMF80ckYtVWpyRTh2WXhHdVg1TWRMcVNnYUJBZnFteUYzWV94LXYwS1JUVC1JNndwakhZcW13VUNDWWRILWxOLTZWY1RubHRyVllud0QzYmhxTjJJY3l1OGc3TFZZTnk1LWE2anlaQ2lpdElTTU54dXg2SU9YaThSVEphenZ4Mi1YNnU2aTN4ZGxZR0EtajNXT1JpUjVLY2w1c2lkZFBObVBNSWUyLW4zLURKMlMwTFdTY3VSYmJocG5WUy12RDRGWUYwN18xN0R3bmg1YjJLR0ZFNnZlWEJJSmlmWmc?oc=5",
+          "published": "2026-12-25T15:14:35+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
           "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVi01dFNZanA3VzRYWlB2Yi0tY01OLVBZc1BoWkt1MzRwQ2NqODBpZEVaaVZoaGk4ZF8yaTN6WHllMEIwYndlODdCWHlMQ2xlN2Y5dEt1aDdEOGEtYktFZ0xpRFdJV1ZqdzZTWmdSU09iRl9RRHMyd2dnQjRRQXNvMG0xbXRhSEpXaXZWMzBZbF9UZjJZTldqWjZ1aWtHTHNyQ0VwT21semNMV25OWUxWZFg1blBNMzNxdEx3dGVGVmV4eFl2ZEdUR2ZLSkgtbDhVeGRxeFZyNXdLZ2Zwc2c?oc=5",
           "published": "2026-12-25T12:00:15+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPalZIdFdzdUttNEV5d2lOQWhoM21LNDlLdWNaVzh4ZGtjVUlMWVpNUmFZQUVUZVBoTDhybWRQWnhtZmdyZDdpaHB1QWxFc29UQmp0SklqYnBidlFzWGtHVlBuYXl3OGkzS2xPOEprZmdKUnpyS0VTaXA2WmVYQ2puUVFjU2tSeVFuUzFCdWdkUjBuUlprODdNakYtMmFXMWFMaFAwSE1hYWR2bFJFVG5VbFlvR1pERGpzaXpEdG9xd0Exd0xMeTluOGdBYVFMRzdCY0lJSm9DOXlaN2tGSlZJXzJtUUIxcnpnSmNWNlNfUmhwYVRXalpNbWRSaXA4bzhBWEE?oc=5",
-          "published": "2026-12-25T11:05:20+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPVDhIRUJPN0xobHE4d1RWWU84UXdHQVk3MFBQLW01RERONmh0eERZYjV1VU10UlEtWUVoNkI5Wm04Y0NZUndMU25HLXZVUXZ4V2JwbEZXUXlTQnJEUG9XRGRGa1FMMUVSZkZONTZRMVFLTmhZSUlvVG91a3JBWk1ISnl2MUxMUnMwSU9zTEp3alBDY1VtRFRmakQ5ZGFvQXlqZnRpRmpXNDlVMXE0NHJwNVUtNHNPaFhEbVpMTXh3dnRWbEE2cEtxMnFYZm1idWVJQ0xVaGJPay1WUzJBVXlvTnNwWnhIV2pxY2xkRnJKQ3pMcFk3OVRka2pkTE12YVNmNDBILQ?oc=5",
-          "published": "2026-12-25T07:15:04+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -81,7 +81,7 @@
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-26T11:27:43.483439+00:00",
+      "fetchedAt": "2026-12-27T04:35:58.153669+00:00",
       "available": true,
       "items": [
         {
