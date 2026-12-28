@@ -1,12 +1,33 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T04:58:33.923266+00:00",
+  "checkedAt": "2026-12-28T14:02:53.968103+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-28T04:58:33.923266+00:00",
+      "fetchedAt": "2026-12-28T14:02:53.968103+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - Explainer: How the Transboundary Haze Pollution Act works #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTjZ4VUlHU1lDZUx5LUUzaGVaWmZHS1hIQXFYVVZOX1B1ZVAxTV9HMGQ3N2hYNmlfZ29XN1l5TEJQVE5fT3dWX1c5Y0NBZU1TOEhnNVZSRWF4S3hNWXR6Z090VlB4NDVVVngtWTdGYURscU9abFE0YV84YjAwS0UxaDdJWW1QeUhzM056UW9DY29GQ1NtVlB3QWtCbDU0emNnSjByR0xxQ05aRDg1andNa3RYaGtLdmIxejBNRGRUVVJOYWxmblowOHpubWdETThTa0dEdXh4Q2Q0SC1pMnRScFBaWlhmX3Jlc1VZ?oc=5",
+          "published": "2026-12-28T09:25:04+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPVnExb3NEWG9wYi0xLTAzLVFGaHk3WE5hb3k0d1NlM1gybVFTZzBfMG9XVWV6OTIxOXYxODNENnQzTGNMUzY0SmNZWHUtRDhvUlpsamhIeWl1QjhLaExuMDNFaS1RWXA3ZTRObi1JWE9mTlZnSlhfc0RvWDlUVXNmMVZ0VF9pUjBqVzFCdTM3T3FCWExiLW9JNEZ1YWx5eFVMaUNvMXM2ZVhXak9sWFJodDJsUm85b0tsWGNkdDRtQmJyMkRNWHpnZmhwMnNnMGZhcU8zcmhpaDNzTzY1NUhXMjU5S2Z0RTVZcE9uVGZDOUs1SUN6S3pVN0xzOVRnR0JVZ2c?oc=5",
+          "published": "2026-12-28T05:22:45+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - #HazeHealth: PM2.5 settling on our food, could be as damaging to your health as micro-plastics #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONUZFM2xmV0xlaW1OUnpEOXpsc2ZhTW5IS194VVlVYjN3ZDg2WUdJRGZrU0RaSmhMTFBkbWJkOWpRMWJNbHdSNEFaRHN5WU9nQ1RpWWlZMVI4cFFSZFF6cWJLd0hlcnlZLTdRbi10czJpZVd6MnhzUzQ0UTEwcUNsOFBOMEI5amM0SzJycEVWU0VmT2I2elJpSUxac0RXTkc3OUhyVEVsdkZFNDU4QjZkenpoV3cwak40SS13Mm5tank2cFdSQjdxV2tLOXpjbVc4TjRtbW5nU2Nwc0pqODR4anpaMzRPaGFIeG4yNWVpbFVoM0xlbzlrM1ZnTDVtX2VHVGgxamhxV000Y3A1amc?oc=5",
+          "published": "2026-12-28T02:36:49+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTF9IdDJIcGJYNXdFUjhJR1hUczNSb1lURFo5bkV6YkJBaXhGVWowdGhOQnBBQXhhYlQ1dmlkT3J3azdxd19TR0xKUnY5a01hSC1FeXdLOE1QUzRjTmhlSUFRbnN6VWh2Y1dCMGpjamxSeENaMzNTSmk0YU1oVW1xQ25PQkpqcnNVT2Fvd3FVRGh2cF9EajZLWUF2VWtURDJocF9rdVhEZU1tZ0liZURHTno2TjhKRnN1MnREQVBCRmZXaTBoV1FYTzFyMFJqYlpnRzlIZndyWXJwZ2hYWXJva0VKR0lUem1MT2xGdlVZZG5SeGMxRUhucEJuWnJnVTJoTVE?oc=5",
@@ -18,13 +39,6 @@
           "title": "CNA938 Rewind - #TalkBack: #HazeHealth: How would you react when visibility on roads worsens, example due to haze?",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTWNPbThPT0FqMnhDUmVZa3g2eUlJY1poR25DaUlKVE4wUWhOVzlrSDJJQjBYckN5eEs5MnlZY1Q0VmVaM2I3QUJQcGVuYUxJeGZnTXRydGVtOTBoRlRmSWgxZWFzTEM5Q1ZJd245QUpUQVVRUEFqWW94UWQxYWx5OXQ2aDlzUHVYcElfbDJKUTZNdlV1UUtSWkdUQ0hhZmZLNFF5T2w4eXMyQUdKZmJ3VTlMTHpPaEQzYlBuTVJKTTVsWkdGYlJUSG9QZGRqcF9hTlBtRE9SNkkyeFFLcGFuR0xOZXpjUjJNaElrUGt6UVJoQlM2Y1V6c3JPWm5SYjdxd09aWWIwTHZNZVJwSUE?oc=5",
           "published": "2026-12-27T03:08:36+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVjk0M3VmYkxrMWo0c1ljT0RYS0kydktGcFhDYUVVQzYzdlNqTm5MRXlOanZKYmhFU1VkRE00ckhRdUhnOFVUWllBTjNyNUc4LWlLS1BrTzNYVlZLeWhEb0JaWXNndk02UHJhWFVzQUJobkw4eTd1X0VmZzl5ZTNuRldScDdvQmZINTNQc3Mwa3ZPX052S0c0dks1WkRMUUU3ZVdYUE5VR0d1UEpfMUw0S0NXZWhJY3VPTU5qVjl0emdCeGE0a0pQU2xubnNtTFcyOEVBR0pkNmEwaW9ZeW94eHNaZGZ6LXFmeUxSQ2Rrb2RXUXg3LWtJeHJkZU84a0VxUHc?oc=5",
-          "published": "2026-12-27T02:37:42+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -62,32 +76,25 @@
           "published": "2026-12-25T06:07:07+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSFJ2V3lXREY5NEhPbi1aQTJyV2NHaWgzQlVXRlphelc1c1JoZ0hXdVUwWkpJbWdFRUxlTG80Tjg3Y3c3WU5BREFzNzE2Y0pTbWd5UjN5T1RHZ2M1YkhnS29sMDF0TlRVdTR4Q0hvcjlraEhSb3ZpcVY1YTB3ZXgxeE8wcXBZN1F5THE4ZndkQUVBNmZVVTJscklqaXJZRVVoMnFzWGJydUxPUGc5WXRQd2kwZC1GLTMxa3RqYk1fVjFET0lFeFlpc1F1MlBfRUFhR21mTzg5aXZXdG1UVWRsVzA0OVBWeTk1WWw5NHpGOW5zbGJyTjlfM1FPUkt6LXczT2c?oc=5",
-          "published": "2026-12-24T08:48:06+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore haze: What PSI and PM2.5 readings really mean for your health",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaUVqRVdkdXhnY1hEVllwZFZ5d1FBTmEwX2R6SnA2Z2pzM1VqRW4zMlVHcEpZUk1ndVNrWHJYZ1dJRXBaUVljSlV5Z1VZdlI0TUJOUjlYYU00TmRFeXlkeDZGeVNUQ2ZjaDc1SmprSEszUlk2REs5WUdtclhjT2R6UlZyY2lEdDhUalVCYjh1c3REbklVY2RkN0pSc2hYSzR1RVZfVXlxanJBa2REWXBFMXZlajNTUTZoMDVFd3B3ODd0cUFqV0cxWllnRU5tOF9DZFFid1UwZFg0Q3BsZXJOOWpwSWczUjFOeW15ZXQ0MzhuQQ?oc=5",
-          "published": "2026-12-24T06:52:33+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-28T04:58:33.923266+00:00",
+      "fetchedAt": "2026-12-28T14:02:53.968103+00:00",
       "available": true,
       "items": [
         {
           "title": "Thailand could face five months of PM2.5 haze from January 2027",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWctM0todW5yTEhyU0lFQ2xvXzYyWTJUYVZZZ0dvVGRQVk84cnNGZFVaLVUxZk9tcjFBdnBIMW5hbUhUcFdXaVpVN2FwNUtac0FsWnVnVTZwVi1qWFZaa3RBN3g3eWhfN09ZN2o4d0NiNV9Tc21yRlNGOGtTRHNQYkdUWTh6MjFiMFBKdE1IdVhOZXhGNHJ4ODdzU3k5cHllZUNHYmFNZ0Q?oc=5",
           "published": "2026-12-27T12:55:00+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "Singapore haze law: Amendments will be made at next Parliament sitting",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mYWNkaDU3aGd6b2tySXJCVFpucXV0TnpPLXRnU2p2RUxqVHI3RVVhNXp4aG1iYktGR2ZObElQTWtvNnhfV1dvOERxeGg3M2VVS1FNU0lPd3lRUDBRX0E?oc=5",
+          "published": "2026-12-25T10:04:43+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         },
