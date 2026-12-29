@@ -1,16 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T06:05:35.333081+00:00",
+  "checkedAt": "2026-12-29T15:37:57.706536+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-29T06:05:35.333081+00:00",
+      "fetchedAt": "2026-12-29T15:37:57.706536+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREpFZGg0SGlJb2hQMV9taUxkZjkzMmJLZWt2SmpCdmZTMl9yN2IwWnpJWFBfd0pYb2tmU2EtOG9VQUExaENxM0k3cVRPMUVfaFZuQUpSejE1bUdIMGdaNnVXZXFSOEVjQU9MRGd4TzJMRWJadTdIYmJNMEFwU2kyeDhacmFXRjZ2b0RoazdzWl9CUjNNZjlEc1Y3YjY3ZE4tOGQtWHB1ZUNvTkpDVm1jNktQZjRFTDhwS0NES1NkLTBvNjJPaTktem5vWldUcGk0eURQZ1BJYWl6a1VraFlxYlZ3?oc=5",
+          "published": "2026-12-28T17:32:06+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRlB4WVV6aEhDLXcwYW5EUDFLdEdMZ2UzWkNiZmt0VjBYcUdURUJVX04wSEpySTgzVXlrSzY2QWVYaDNxY29vM3pDVy1oRS1pRjR4aDFKY0tpNU5EZTVlc05NRW5KNHVjcFl2U3ZPamFTdFB1VGVuTk42aGVzV1FsSVlOQ0JhYk9CTmg1STlvVGxxS1NiTmlhT1ptVWdTdTlsQUZjSXJPS0gwV01HYUpqNkdvTWUyYXUzc3RjQjJKQnVTN0Z2MmZQaVFpSTVVUUhSSU5NYkNEeGJrdENEOFdraEpXQVF2b1hsTVhhVUxyTnhzZXdOaDBuUm1xeXgtZ3ZmTnc?oc=5",
+          "published": "2026-12-28T17:20:56+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - #TalkBack: F1 report card; did you even notice the haze amidst the excitement?",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY09kTEN1cW5GMnhiZDRpTTY1Q2xZQUZpNUd2SlJHN0JkSjFuRTRXVTJKdVR5TjgwU1cwR0VMZWZPZ2ZuSmFBYUlDLXl4YnZVR0x3S3l2MzRzY2p4aDlKcGlMeng3cTZGbFhiYjdteHlRRlVEdEdPVGN0ZnAtN1Bxd2l6eXBQTkFKNVg4bHF2eTluREI3elk2UXNwTUlLRFNKWFFMLXc5X2hVVFZYQk1Cc2JlaFl3Z25RUkZHdTVud3JVT2JYN1I3clJRZVdwUGh3VEdOSVV1VFVNWlFld1duVVRKbjZ0N0dUY3dHUDh3bHhUdw?oc=5",
           "published": "2026-12-28T17:07:37+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdmNHWk8xV2Z0dHNRNzlMNFplSF82YUtsaV82MkpfZks3RjFvOVpDdEMteHMtaWEtSks4bEozVkxXWGthQjViSWVOcldIMGdsZlN6MGMxMmJsdllqVE1pY2w5Q1VYMTJKNjFyZXRPNTFWVkpObzVQdjJTcFdKR3QweHZCWTV6d0lCTWR2eEppOUpSeXJLeENPS3MyVUFPZnl4TlI0ajZYeHgyNEM0c2ZkczRmenpLZ0VfNEo0RDFxbHNHaHZwUDRXV3ZoNHR2TjVqRmhBblQ1RnFoTER4dlJ2WXQ4UVBhTmxDWmc3MlpZdjR5ODZ1WTN5V1UwSE9oVGp3SWc?oc=5",
+          "published": "2026-12-28T15:55:05+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -29,16 +50,9 @@
           "via": "Google News"
         },
         {
-          "title": "CNA938 Rewind - When haze hits 'very unhealthy', do you need to wear your mask indoors as well? #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOY1l3d3NJaVc2LXJMREVVY193aEtNUm93QnA3NmU5UHdCS3BMcEZkcFRFQ1lUdnNDTDQxNFZZdVIxdEUzZklRRHVMVWlmT1gzZ0pWMnVTS1NEUF9ndm9rQkNtQS00TUlyZnpsYUE5ZE5YMGtYU21HY3pUaE9qMG9QRUdxbmx4VDh4NVRLNFVwN1lxNERaWTQxV1Q4d1k5ZUFRU1lZYnVjc3MwRUVaa3luekZEd0Q4a0VMVmRKcTdzUTBzTnFRZFdNckxLOUF2aUhnZWhBTXZFUHZMZEdKbTJ4MHozdWVJS1A1NG1xUjZGb3NSV1Y2bEkyaHpsWjJMYm1CdHc?oc=5",
-          "published": "2026-12-28T07:42:42+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLWEta01aVVRRa3RvWDBVaWxhV0RVZlBmdGxPWVlaa0lCZ1Z2cHE5Nnh5QzU1YTlDNU04cTY5dkRfeDd0YW9DbnhIX3luaU9uMTVzaUlyOG9lSm1EVno0ZWdQbDh6LTd4anF1ZTBDR1BDVHlxN2x2a0hkc2FxajdoVzN6T1NSMFdNbDBSaTJJQWZ3QWZPbUN1WXlPRVdUVDEza3hwU3drWVVYSUJGeE55V3Vhd3NTQUlvNTlub2ItTG55UWFOUnVZc1lBMVkxUGVTNE9nTE1nTDh3dXlXenV6SmZ3?oc=5",
-          "published": "2026-12-28T04:41:07+00:00",
+          "title": "CNA938 Rewind - Singapore haze and mental health: How to cope with prolonged poor air quality",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTGtvMFVfQ2JNdDRaMlpEZG1wR2t3M2RKaktndVB5dWV4cDhMTF9PU1g0OVR5RG13UzhHSXFBOEI4dFk3eUU2a2QyelQ3c25maFZ4MUxjanhyZEctM3hrdVlpalJFVkdjZG5Pd3ZzWFJvU05VV2RZU0pQVEtoanJxamJyakZWNm5JVHlzZlNZMzNENjB5eU1ubmRFM2tuZmJmd180Z2I3aW5mSnJFMmlYVng5eF8tcHc4MVNRc0UyalpCVEY4eE1kS214MzRLdjdsWFFWYlhHMVNDYTZ0bFJEVzJrUlF2LW9kTVBNS2hQd0p5TlBkY0E?oc=5",
+          "published": "2026-12-28T06:16:08+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -62,26 +76,12 @@
           "published": "2026-12-27T05:13:21+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: #HazeHealth: How would you react when visibility on roads worsens, example due to haze?",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTWNPbThPT0FqMnhDUmVZa3g2eUlJY1poR25DaUlKVE4wUWhOVzlrSDJJQjBYckN5eEs5MnlZY1Q0VmVaM2I3QUJQcGVuYUxJeGZnTXRydGVtOTBoRlRmSWgxZWFzTEM5Q1ZJd245QUpUQVVRUEFqWW94UWQxYWx5OXQ2aDlzUHVYcElfbDJKUTZNdlV1UUtSWkdUQ0hhZmZLNFF5T2w4eXMyQUdKZmJ3VTlMTHpPaEQzYlBuTVJKTTVsWkdGYlJUSG9QZGRqcF9hTlBtRE9SNkkyeFFLcGFuR0xOZXpjUjJNaElrUGt6UVJoQlM2Y1V6c3JPWm5SYjdxd09aWWIwTHZNZVJwSUE?oc=5",
-          "published": "2026-12-27T03:08:36+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #HazeHealth: Rainy days may seem to result in \"cleaner\" air, but it's not a haze silver bullet",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbnZVMnc0UlpnTVpaa3J4NFBrSERBZDFPNXVRbmw5Rmw1RXFPTDhWaUlvVUpLXzBPdU45VUo2d3A0dE9XcFRrTm44UTByeWdFb0RBMmk2RjNpakJ6SVA3OHZ3U2hSSGNkNU5wTnV1YU1RRWh5dGZPc2xiOW9YRld0RU1fQnpaS3BfOWpONmpOc0FGblZVN09kZEkwaFVDYXNYcXo4dXZFRzBwOU12bXFjVHZvd2VWdHJxMUR2eFZaZjllaFdkU0xIMU1SWVZQY29qNDUxUGh6SGU4LVp0Tk5CejlfaVhzQTdNNURoNlVmUVo5SGVEOWVnenhQQzhrUEJEOHktUA?oc=5",
-          "published": "2026-12-26T06:49:46+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-29T06:05:35.333081+00:00",
+      "fetchedAt": "2026-12-29T15:37:57.706536+00:00",
       "available": true,
       "items": [
         {
