@@ -1,12 +1,19 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T15:37:57.706536+00:00",
+  "checkedAt": "2026-12-30T05:10:41.142108+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-29T15:37:57.706536+00:00",
+      "fetchedAt": "2026-12-30T05:10:41.142108+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - #TalkBack: #HazeHealth: How would you react when visibility on roads worsens, example due to haze?",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWnRDeExkQ3Y5WERfd19ncjhFWjVKWWJva3dwdEtFbFpFUUFhbXc0YUxkM0FYSTdHNFJOa0ExbDZkQ2pwYzA0WHZxNlBabzBVanItejh6RzNmbkZSZnlwcmNPeW15XzhPalBwVW03Tzc4WmhqUjJBLTE1QjFRZHcyeVlfaDVFNnFVWDlrd0lNYVBabTd1d2FqbHVhSjRnS2JDNTlUenhZTmEwLVlGbXNSQ1hBdGNib2lTWmI4RzVoTG5RQ3F2N2xrczNOcUJFUURGc05qMVd0MXV4S194cy04aFB2SF95eTRZUW12VGlQc3ZyZUVFWS1WcDVCNTJVT25iLWo0Q2dBdUxRTF9ZNHc?oc=5",
+          "published": "2026-12-29T20:22:15+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREpFZGg0SGlJb2hQMV9taUxkZjkzMmJLZWt2SmpCdmZTMl9yN2IwWnpJWFBfd0pYb2tmU2EtOG9VQUExaENxM0k3cVRPMUVfaFZuQUpSejE1bUdIMGdaNnVXZXFSOEVjQU9MRGd4TzJMRWJadTdIYmJNMEFwU2kyeDhacmFXRjZ2b0RoazdzWl9CUjNNZjlEc1Y3YjY3ZE4tOGQtWHB1ZUNvTkpDVm1jNktQZjRFTDhwS0NES1NkLTBvNjJPaTktem5vWldUcGk0eURQZ1BJYWl6a1VraFlxYlZ3?oc=5",
@@ -69,32 +76,18 @@
           "published": "2026-12-27T10:19:50+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTF9IdDJIcGJYNXdFUjhJR1hUczNSb1lURFo5bkV6YkJBaXhGVWowdGhOQnBBQXhhYlQ1dmlkT3J3azdxd19TR0xKUnY5a01hSC1FeXdLOE1QUzRjTmhlSUFRbnN6VWh2Y1dCMGpjamxSeENaMzNTSmk0YU1oVW1xQ25PQkpqcnNVT2Fvd3FVRGh2cF9EajZLWUF2VWtURDJocF9rdVhEZU1tZ0liZURHTno2TjhKRnN1MnREQVBCRmZXaTBoV1FYTzFyMFJqYlpnRzlIZndyWXJwZ2hYWXJva0VKR0lUem1MT2xGdlVZZG5SeGMxRUhucEJuWnJnVTJoTVE?oc=5",
-          "published": "2026-12-27T05:13:21+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-29T15:37:57.706536+00:00",
+      "fetchedAt": "2026-12-30T05:10:41.142108+00:00",
       "available": true,
       "items": [
         {
           "title": "Thailand could face five months of PM2.5 haze from January 2027",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWctM0todW5yTEhyU0lFQ2xvXzYyWTJUYVZZZ0dvVGRQVk84cnNGZFVaLVUxZk9tcjFBdnBIMW5hbUhUcFdXaVpVN2FwNUtac0FsWnVnVTZwVi1qWFZaa3RBN3g3eWhfN09ZN2o4d0NiNV9Tc21yRlNGOGtTRHNQYkdUWTh6MjFiMFBKdE1IdVhOZXhGNHJ4ODdzU3k5cHllZUNHYmFNZ0Q?oc=5",
           "published": "2026-12-27T12:55:00+00:00",
-          "source": "The Straits Times",
-          "via": "Google News"
-        },
-        {
-          "title": "After changes to haze law, S’pore’s probe into firms will be keenly watched",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkRZU1F5eE5TUG1DSzc4MkM5ZTdSRWxVelBRUzROTThrZUwxUUw1RmhPcVBEZmxBQl9pWnh3cjdsYWE2SnFCM2lfamVFY2hhdjY5VllSQzdSMnJhSkdGYWRObUpOM3l6OFh0eXNNeVN0bUF5d1A5LUNuLUhpSjJoT29CUTJibHdvOGhLd1Bic0Z4WnNFY2dXVmhEeVZ0VkJqZHliUHJpX2JnQkVKclVQNElMNERwNk1IcnRzYkl6b0o?oc=5",
-          "published": "2026-12-22T21:00:00+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
