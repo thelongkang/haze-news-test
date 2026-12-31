@@ -1,12 +1,26 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T05:13:55.180148+00:00",
+  "checkedAt": "2026-12-31T13:57:12.946427+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2026-12-31T05:13:55.180148+00:00",
+      "fetchedAt": "2026-12-31T13:57:12.946427+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzEzM0daN1Y5ZUg5NWVEVW9Iaks0bV9LQWUwbmFMMEtIQzZNYVcwbFZycVRoc0RfRzd6elI5RkQxQkR3VGQyWkRTeEdGWXVVa0M5Yi14aEdiVzFPRFZ3V1JHX3paS3g4ZFJscXhSMVFBeUF4cWpWZWs2UGFUeUpmNVQ2TGN0NTFNSVlFQ0ZXVGwwUi0xb2pUNENtSGJfdVlaMzFVZ1RYXzVqWlEtRWtYODNrYnNNQnVnakZrTWVNN0d3TW5uVkthcE1xWVQ5NWhYdXVZMHJKWTY3LUlfYjA4?oc=5",
+          "published": "2026-12-31T00:25:58+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Haze particles make you feel hot and tired, and can kick in 1hr after exposure #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNOU9NNVc1dzJhWFZ2YmVvZEdySUhwVWhURW0wSklFMkZ6QzBrb0liQ3NFQTE5LURncU11ZmY1d3NZOXVXTk0xT19ydG9Zcmt0NEt2cUJoV19BYjc0SWdYTUFWRGNhVjZ5ZXBmUDY2TUJsQTlHVVlwVkplMUh5MENITGJLbGdyWXZPU1RKUE84dmhfSEpfNzFNeVM5M3BzemlRc2U2Yld1QndfZjVhTUV5dnBXUWdZVDJ3eklOVTNfaVMwZGY3WWIyUGU4d2FDSHBxbFBjYkNabWE4U040enRHTi1rUVg0dC1oNl9JWkNrdWtVeFpEaG9wc2NHVkF3TFFGTUR3U0pBbkJ0RWwz?oc=5",
+          "published": "2026-12-30T18:55:16+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - The Wellness Hour - Can the haze affect your blood sugar? What people with diabetes should know",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc3dpUl8wNC1sU3J1OGctYVlONW1ZWlYzeHczRnNvRnI2cXluZmRoanJCcF94anA1aUUyY1dJUlNQVGJPQnN4dFE2ZlpnbzdJUlpMNXVpT0xLQVg3Ulh6VHh5ZnFZX1lPQjFaSFlQS2JrSnFYMnkzLXZJY0dlZl9Ba0VQdGFVTDlkbGxhY2JZOUhhLVJWUUdIQkJ4c0tNMDNEVG8tRUMtRHBFOWVOeWxWeVRDdi1ZckpBREZPZno1V0NpaGpMY1Eya2dFZWhvbVdXWGV4YUVUTDZsQ011c3ZXbHZR?oc=5",
@@ -16,8 +30,8 @@
         },
         {
           "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNmVqLXBSbUNvWVhIVU9Ld3FxZGtmY19OYldPb25fY05XaE12TTVuWDIxOWp5U1pjdlhfRnNKQzh1QW5VbVYxWGl4Z0NpMGs3S1pyT0ZYV3h4MTkzeXVJVWJlVjlsUl9NOGkySGJtdjJyWlZYY1NaWHBPb1RXd0dKREdMZks5bUhhU1h1TUVtUEljYlVyT2ZOVDB1OThvVDktWUZ3VXFabENCeWswZUVYMGU4ZU5FMWdlN084ZW83dGYtV3pNMFJpY0VhLVVoZVJFU0RPMlp4RTFhRlZxWnluUXJNWDlFNnBuc0ZkeE5HaVlUeU1paDdmZWx2N1JmSWhJdXc?oc=5",
-          "published": "2026-12-30T10:16:40+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWnNxYnJma2lEaWlSSm56R2Q5X1RwVHVFWkJyNktBdXFKSzQzUjlpQjdsYnh0dEZFT2pNNktZeC1Hc1FXeEVDYmtBSlV5Y29ZcWNSbkdlRE5GZzBieGpTdmZqMkZyQWdXbGRJT08tbWFkOFlKeThCbzRiUWdVVXBiaFFNUVR4Zmc5SW80eXdCcHJCb2hVMlQ4NFFzWW9LUWwyZ2M1SW90dEtIN3JtZk1ZZGNYNFM3OEN5VHhPOE4xRENCRTRRX3VPMTUtVDl3TGRDSDBSNmdsb0pZek8yTm5aZUxvc1hLcVZkZ2UxSmZWT3lraDh6VG9kb3cxMnVHTzRD?oc=5",
+          "published": "2026-12-30T11:20:45+00:00",
           "source": "CNA",
           "via": "Google News"
         },
@@ -62,26 +76,12 @@
           "published": "2026-12-28T17:07:37+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdmNHWk8xV2Z0dHNRNzlMNFplSF82YUtsaV82MkpfZks3RjFvOVpDdEMteHMtaWEtSks4bEozVkxXWGthQjViSWVOcldIMGdsZlN6MGMxMmJsdllqVE1pY2w5Q1VYMTJKNjFyZXRPNTFWVkpObzVQdjJTcFdKR3QweHZCWTV6d0lCTWR2eEppOUpSeXJLeENPS3MyVUFPZnl4TlI0ajZYeHgyNEM0c2ZkczRmenpLZ0VfNEo0RDFxbHNHaHZwUDRXV3ZoNHR2TjVqRmhBblQ1RnFoTER4dlJ2WXQ4UVBhTmxDWmc3MlpZdjR5ODZ1WTN5V1UwSE9oVGp3SWc?oc=5",
-          "published": "2026-12-28T15:55:05+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Explainer: How the Transboundary Haze Pollution Act works #SGToday",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTjZ4VUlHU1lDZUx5LUUzaGVaWmZHS1hIQXFYVVZOX1B1ZVAxTV9HMGQ3N2hYNmlfZ29XN1l5TEJQVE5fT3dWX1c5Y0NBZU1TOEhnNVZSRWF4S3hNWXR6Z090VlB4NDVVVngtWTdGYURscU9abFE0YV84YjAwS0UxaDdJWW1QeUhzM056UW9DY29GQ1NtVlB3QWtCbDU0emNnSjByR0xxQ05aRDg1andNa3RYaGtLdmIxejBNRGRUVVJOYWxmblowOHpubWdETThTa0dEdXh4Q2Q0SC1pMnRScFBaWlhmX3Jlc1VZ?oc=5",
-          "published": "2026-12-28T09:25:04+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2026-12-31T05:13:55.180148+00:00",
+      "fetchedAt": "2026-12-31T13:57:12.946427+00:00",
       "available": true,
       "items": [
         {
