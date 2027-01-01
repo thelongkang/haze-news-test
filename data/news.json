@@ -1,12 +1,40 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T05:38:04.781350+00:00",
+  "checkedAt": "2027-01-01T14:35:46.489704+00:00",
   "sources": [
     {
       "name": "CNA",
-      "fetchedAt": "2027-01-01T05:38:04.781350+00:00",
+      "fetchedAt": "2027-01-01T14:35:46.489704+00:00",
       "available": true,
       "items": [
+        {
+          "title": "CNA938 Rewind - Market Watch (12/10): Could the haze place more pressure on Indonesia's economy? #SGToday",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX3FWUDdXYmF6TjNjQXlFUDllRE8tTkhidTV6dGJlQ3JLMWpuc1FuSmdRRHAxUmk3ZWFnMWxtNzU2b3F6dDBac2ZkQ3Budk5XQ2NDdEEwWURodEZjMlRNYmJOZ2J6UUJYTC1tVy0teTAtUGJhb1VKR3FheXlHdWJmNVo0ZDhsUER5ZEdNVW9pNUxpZ0FjZG1FZnVRWjhDRUNtZ3NzVHh1bHRkMDVvNVZwaURTOVhnOGdnU2hnVUFSUnhPVVo3N19ndjRwMHA4TFFWSWFwNklTNElUSW9aT2hQMUFOSEoteDJ3ZUVlRFVvWUlNZ0JwNU56TTJpeG5hakk?oc=5",
+          "published": "2027-01-01T10:03:55+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQ2pYQVFFN3JmdFJZd0J0X2tIaE5wSEJYVThHNHNkTEJkN0xHWHppc01nN3dNbEFUQWUwNnNLM2pabmdOVXVHRE95VHhiNV9rOFRGOFFFTTdicHY1SkpQNW5mWlpPZU9TaEw5eFpsWTFzRnhMMXE1SkJuek1vRlJiM3JDdUNIaTctX2o2VlJRWW5NajNMLUgtcTEtMWVKUVRyVjJHWDZIRHM2NFpLa0YyalZYeVlBa3FRa2VhNmxGdGMzVVlwckhKM0lXQnI1bjUxdjNfWmZsZ2Y0SHg3NF9Gbm9hQmpTemJma0h5ekZLWTBVUk9XNVFiYk5mZ3BDNDQ?oc=5",
+          "published": "2026-12-31T20:01:28+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Is haze costing Singaporeans more than they think?",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3h6SXAwOWs2ek9yRmk1X21pMHYxVnA5NEF0UjRYcjRkcmRqTWlDOU5ERk1UYjB3cWVZOUVWV0hDSFpTV25JTGdVcWlzYjZ1aFlRblMxMktkV29UYl9WSjl2MktzVmh1T2FiTHNDQnpWSG4wS2tsQ1lCTlptenI1eUxnLUZ1a2d0dmlLZGt5R1RPbFVqbXpJeFpkTEptblp3M1lyb0g0MnAzUkZWZE5MdWhoZjdWaDRteVN0dWxXTjhjV2ZoQUhOa09ON2FzZnBUMVE?oc=5",
+          "published": "2026-12-31T18:20:00+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
+        {
+          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOHp0TFFmXzFWYXI5NXpidE4xbmREelV5dllySS14NmVVb3h5a3hUWGlMdVJXN1VFbU5JcnkzV3U5TG1xYWxLdl9TR2dDRTVYVVk1bEc2TXI5ZTdGWEJmblZfWDJyaUpFTXpTWXFBM3hCczRqanI0cTZ2YmNSMm5zNlJPVlpPdG93Y2E0dDRLa2JqUFNWcWF5bzM2a00xSFpucjBhUlkyalJFUHg4cFY4U0tGeDBSSVJSNy1TV3NuMTBMc3Q3c0s3cUUzbk1MTXllWnAtMU1FclRoV0dGQk5CMVQ4Q2c1NEliTmp2d0pkVnM4bjVsMjVwdVlhdXJQdTR6?oc=5",
+          "published": "2026-12-31T14:22:12+00:00",
+          "source": "CNA",
+          "via": "Google News"
+        },
         {
           "title": "CNA938 Rewind - Haze particles make you feel hot and tired, and can kick in 1hr after exposure #SGToday",
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR3ctcERmOVhFMHhoSDhOeXdaNndfZHpwdG1VMVpKdXE2RU9SdEtLRDhzc0UtVzAzZVE2TXFNQjVXWEhhcW1BWEVhVEhKdGNLb3BZWVhWU0pFR0lqc2FQeF9kOGNER1hEUXVLM2xwUEVONkIwY3g0SzljdkZ0bDlwMXZFLWxXSGEtTC00SmlpWWtldU9IdkpyNE1ObWFUeERoNFMxeTlidi1mZFFPMy1RWTBzTjFtS24wbFVoMl9IajMwdXZBLXFkYklTZWQwMVJtN1BiVGQzM1J5eGVxUGxUNFVwQmQ4VHdmSjI1RUt4TnJfX2V2X1lVeVdQOXdmMkt3V2d3NkNHc1BZb1pX?oc=5",
@@ -48,40 +76,12 @@
           "published": "2026-12-30T22:12:06+00:00",
           "source": "CNA",
           "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - Singapore's haze law: Can companies behind Indonesia's fires be held accountable?",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWnNxYnJma2lEaWlSSm56R2Q5X1RwVHVFWkJyNktBdXFKSzQzUjlpQjdsYnh0dEZFT2pNNktZeC1Hc1FXeEVDYmtBSlV5Y29ZcWNSbkdlRE5GZzBieGpTdmZqMkZyQWdXbGRJT08tbWFkOFlKeThCbzRiUWdVVXBiaFFNUVR4Zmc5SW80eXdCcHJCb2hVMlQ4NFFzWW9LUWwyZ2M1SW90dEtIN3JtZk1ZZGNYNFM3OEN5VHhPOE4xRENCRTRRX3VPMTUtVDl3TGRDSDBSNmdsb0pZek8yTm5aZUxvc1hLcVZkZ2UxSmZWT3lraDh6VG9kb3cxMnVHTzRD?oc=5",
-          "published": "2026-12-30T11:20:45+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "Deep Dive - Does air-con keep you safe from haze? What we might be getting wrong about haze safety",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS3hieW5TVnZzVUxRaVhiNE9JcGVYMDdRbmRROTN6b1RySEVVNktudEtmOHJncGZuZGV0eFUzS0hoVFBLUHlybzRFUUlkRVN2SE1RRXZNTkRMOF9ZQzliNmdGeDRURTZURm1xaTVLZmRPRVJyZ1pSZTliNUxBc28wa3VYQ2dMUW5qSEtJNkxJTlNBS1BBNllNZlRhYzRQcnhCYmNzcDQ3dnMxdGx1ZE1QdnBaTDVqbC0yMk5Gc3ptMV9uWkdMUlQ0dzI0aU5VZ2NSOElaWDNGd3pDWHJoTWc5ODdjcDBmNXNsRC01RHh6OWJZeDJwLWc4aFpSbnh4Wmc?oc=5",
-          "published": "2026-12-30T01:05:51+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: Will Haze aftect Singapore postcard to the world, F1?",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOREpFZGg0SGlJb2hQMV9taUxkZjkzMmJLZWt2SmpCdmZTMl9yN2IwWnpJWFBfd0pYb2tmU2EtOG9VQUExaENxM0k3cVRPMUVfaFZuQUpSejE1bUdIMGdaNnVXZXFSOEVjQU9MRGd4TzJMRWJadTdIYmJNMEFwU2kyeDhacmFXRjZ2b0RoazdzWl9CUjNNZjlEc1Y3YjY3ZE4tOGQtWHB1ZUNvTkpDVm1jNktQZjRFTDhwS0NES1NkLTBvNjJPaTktem5vWldUcGk0eURQZ1BJYWl6a1VraFlxYlZ3?oc=5",
-          "published": "2026-12-28T17:32:06+00:00",
-          "source": "CNA",
-          "via": "Google News"
-        },
-        {
-          "title": "CNA938 Rewind - #TalkBack: F1 report card; did you even notice the haze amidst the excitement?",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY09kTEN1cW5GMnhiZDRpTTY1Q2xZQUZpNUd2SlJHN0JkSjFuRTRXVTJKdVR5TjgwU1cwR0VMZWZPZ2ZuSmFBYUlDLXl4YnZVR0x3S3l2MzRzY2p4aDlKcGlMeng3cTZGbFhiYjdteHlRRlVEdEdPVGN0ZnAtN1Bxd2l6eXBQTkFKNVg4bHF2eTluREI3elk2UXNwTUlLRFNKWFFMLXc5X2hVVFZYQk1Cc2JlaFl3Z25RUkZHdTVud3JVT2JYN1I3clJRZVdwUGh3VEdOSVV1VFVNWlFld1duVVRKbjZ0N0dUY3dHUDh3bHhUdw?oc=5",
-          "published": "2026-12-28T17:07:37+00:00",
-          "source": "CNA",
-          "via": "Google News"
         }
       ]
     },
     {
       "name": "The Straits Times",
-      "fetchedAt": "2027-01-01T05:38:04.781350+00:00",
+      "fetchedAt": "2027-01-01T14:35:46.489704+00:00",
       "available": true,
       "items": [
         {
@@ -95,6 +95,13 @@
           "title": "Thailand could face five months of PM2.5 haze from January 2027",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWctM0todW5yTEhyU0lFQ2xvXzYyWTJUYVZZZ0dvVGRQVk84cnNGZFVaLVUxZk9tcjFBdnBIMW5hbUhUcFdXaVpVN2FwNUtac0FsWnVnVTZwVi1qWFZaa3RBN3g3eWhfN09ZN2o4d0NiNV9Tc21yRlNGOGtTRHNQYkdUWTh6MjFiMFBKdE1IdVhOZXhGNHJ4ODdzU3k5cHllZUNHYmFNZ0Q?oc=5",
           "published": "2026-12-27T12:55:00+00:00",
+          "source": "The Straits Times",
+          "via": "Google News"
+        },
+        {
+          "title": "Singapore haze expected to persist ‘for some time’, could reach hazardous levels: Grace Fu",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xLXh3ZDhlM0l2cWlwbW45dm4tZmVVeG9LdDdFVHhtWktsdjBIRE9QV3hzZzZJN0ZJQkh4OVpjY1M0Q04zV2gwdnVRenlzZm54aVpaT29yUnRTblpvZ0E?oc=5",
+          "published": "2026-10-16T09:56:03+00:00",
           "source": "The Straits Times",
           "via": "Google News"
         }
